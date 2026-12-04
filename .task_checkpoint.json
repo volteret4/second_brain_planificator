@@ -6088,5 +6088,3204 @@
     "status": "TODO",
     "created": "2026-06-09T06:35:33.535816",
     "tw_uuid": "a2b62335-9e79-4d2f-ae70-b423e0187323"
+  },
+  "60735e2c277d235b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #enlaces_artista_album - arreglar spotify url e id de album 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:06.096699",
+    "tw_uuid": "4a7ff3c7-3366-454f-8014-3f257968a0f5"
+  },
+  "f143acf9356ad055": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #redes_sociales MÁS ROBUSTO 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:07.817836",
+    "tw_uuid": "cc0e0200-b7bc-4d25-80d0-88841efea1ea"
+  },
+  "5f7df8be21fecb6f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mb_sellos S los sellos? Esto puede tardar y generar muchas solicitudes a MusicBrainz. (y/n): \") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:09.552914",
+    "tw_uuid": "1845f10d-bd82-40ca-bdfd-8d976c67ca69"
+  },
+  "da68c2b4ac7c0e9f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mb_sellos S los sellos con URLs de Wikipedia? Esto puede tardar y generar muchas solicitudes a Wikipedia. (y/n): \") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:11.297646",
+    "tw_uuid": "21abe4dd-a7a5-4c10-9774-08cfde1423c7"
+  },
+  "a5e963e9fe7a4efa": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #rutracker S los artistas 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:13.030640",
+    "tw_uuid": "d77006c0-b195-4ae7-9c60-00955461097b"
+  },
+  "985e3d7babc9a8c1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #rutracker S los {total_artists} artistas (modo búsqueda completa)\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:14.757302",
+    "tw_uuid": "da42528d-2ba6-48f2-b652-00647f6358bb"
+  },
+  "b1f29dd74da30e51": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #review_scrapper S los álbumes nuevamente\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:16.530785",
+    "tw_uuid": "51515fbd-0c0b-457a-bf7c-6f219c61e55d"
+  },
+  "19f370121b34d353": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #jaangle_module S los timers 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:18.283549",
+    "tw_uuid": "4a92e40b-4d91-4393-81d1-e2fe2d587deb"
+  },
+  "68c1e1ad94c97eaa": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #muspy_releases_module lo anunciado, serán decenas de miles... 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:19.998919",
+    "tw_uuid": "8e35d113-f0fa-4659-b3f1-99238bb1d865"
+  },
+  "97ee045920c9c7d5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #muspy_releases_module S los botones flotantes huérfanos 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:21.687764",
+    "tw_uuid": "8b6c6d70-f606-4e52-a337-6943ac8d1fe7"
+  },
+  "314bae3effc11deb": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #music_fuzzy_module PRINCIPAL.\"\"\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:23.423844",
+    "tw_uuid": "41c246c6-de1a-47b6-bf9d-631a8e70b1ac"
+  },
+  "ade60ad30c5b1196": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #lastfm_manager S los años y meses de la base de datos actualizada 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:25.148696",
+    "tw_uuid": "ed854f05-0997-4960-8f3e-d4a535745e7a"
+  },
+  "27f44d2ecb3f2211": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #lastfm_manager S los datos de forma segura 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:26.842356",
+    "tw_uuid": "d4dfc94e-cfbe-4d59-9338-bda9ded3f60c"
+  },
+  "7597b3616da706f7": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #artistas_submodule S los álbumes para cada año 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:28.579571",
+    "tw_uuid": "a3e8b05d-a491-4908-8554-0462a41b68bb"
+  },
+  "479aec994c455794": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #artistas_submodule S los años que tengan álbumes 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:30.349010",
+    "tw_uuid": "7c07ea9f-e317-4512-bf69-6abe92e42ab8"
+  },
+  "696bf8c0472a5b47": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #artistas_submodule S los años en el rango en years_to_display 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:32.096635",
+    "tw_uuid": "2feb7f3d-f0dd-4bc2-9332-34d520822cf5"
+  },
+  "3c7bcbb4dd388099": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #actualizar-todotxt /todo.txt /home/huan/Documentos/todotxt/todo.txt 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:33.868261",
+    "tw_uuid": "7ee6efa7-ec95-467e-b71f-1d52268952cd"
+  },
+  "60c73aaef4e7e713": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #docker Adapt for arch systems 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:35.636729",
+    "tw_uuid": "55a84837-56c4-42ce-9245-3b3d10b6a93b"
+  },
+  "7caba0ac138295ed": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #test_newpipe ALL 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:37.383755",
+    "tw_uuid": "5318d194-d603-4946-a85d-26be9456e48f"
+  },
+  "aad656e970fc8af3": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #newpipe-links ALL 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:39.121002",
+    "tw_uuid": "a4ae3f25-b752-4e26-b2d9-444c71285e22"
+  },
+  "a1d165e39895ec12": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #if_firefox_active AConfigurar playerctl y mpc. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:40.880018",
+    "tw_uuid": "8ae41b86-d661-41ee-91ad-a5ba57652031"
+  },
+  "7f814f28e86fb06b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #disco_pendiente.BAK # Notes: 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:42.625609",
+    "tw_uuid": "434e6845-41e9-4893-8cde-0765f39d75d1"
+  },
+  "af71170f5cd0c56e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #t_todo en Obsidian @Scripts @tareas due:2025-02-11 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:44.379536",
+    "tw_uuid": "d62f0335-77e4-4d32-af1d-fd493fb500ea"
+  },
+  "405387cdd7197f99": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR = Path(\"/mnt/windows/FTP/Wiki/Obsidian/Important/todotxt/todo\")  # CHANGE!!! 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:46.128165",
+    "tw_uuid": "fa9a6e6c-a42a-455e-bec8-f0844fa42dc4"
+  },
+  "96edb6423a4bbc6a": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR_ROOT = Path(\"/mnt/windows/FTP/Wiki/Obsidian/Important/todotxt/\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:47.876185",
+    "tw_uuid": "4e3cf606-6402-405f-be00-595e717a22cc"
+  },
+  "f70f028c4022d803": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR_ROOT / \"todo\" / \"t_todo.todotxt\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:49.635443",
+    "tw_uuid": "91f99caa-7321-4e06-94c1-751f0ca5dd93"
+  },
+  "b18636d0c526d65e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR_ROOT / \"albums\" / \"a_todo.txt\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:51.390751",
+    "tw_uuid": "047afd5a-f3c4-4a45-8abb-827b5fe0656a"
+  },
+  "2a8d75da4fbf60ab": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav {titulo_obsidian} 📅 {fecha_fin} ⏳ {fecha_inicio}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:53.132459",
+    "tw_uuid": "9e3b4886-9af4-4bf1-86b5-9cc22711ad8e"
+  },
+  "6191dea7ddee9280": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR}/t_todo.todotxt\" > \"{TODO_DIR_ROOT}/tw_from_t_todo.json\"' 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:54.882342",
+    "tw_uuid": "8efb7324-8230-4e19-a7e6-6918767d11ec"
+  },
+  "ed62a33df78048d6": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR}/tw_from_t_todo.json\" | task import' 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:56.639436",
+    "tw_uuid": "87005447-0037-454d-815d-613116c957c8"
+  },
+  "e78e41f983421c61": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav corregir importacion para no duplicar 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:19:58.408340",
+    "tw_uuid": "e6cf050d-80b8-49f4-aa7b-c72b76419bbe"
+  },
+  "c9d7d96f8d75a705": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_TODO .sh 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:00.227697",
+    "tw_uuid": "c9acb093-5c84-457d-afce-432ab359ab95"
+  },
+  "dd2399a165cf71cf": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi TXT_CFG_FILE=\"${HOME}/.dotfiles/config/TODO/todo.cfg\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:02.008191",
+    "tw_uuid": "39823195-8237-46e0-b783-eb34b24f4a21"
+  },
+  "72c8bd30b1ddccf9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi /todofish.conf\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:03.752934",
+    "tw_uuid": "8cab5b57-71d8-4ee3-bc88-80569b2259e6"
+  },
+  "c28f18871947eeb5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi _BIN=$(command -v todo-txt || command -v todo.sh) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:05.478860",
+    "tw_uuid": "2edec270-5044-4a21-9ffa-fe2af7106eea"
+  },
+  "948cd68dac6e6f20": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi _BIN\" ]]; then 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:07.213506",
+    "tw_uuid": "18d52326-4999-48b8-b5e0-5a3ba70ea39f"
+  },
+  "2a35afafea136e3e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi _BIN -p -d \"$TODOTXT_CFG_FILE\" \"$@\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:08.955126",
+    "tw_uuid": "3ce81c3f-2103-4b81-b771-299d54932ee5"
+  },
+  "14bd759ed2791df1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi TXT_VERBOSE=0 runtodo_verbose \"$@\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:10.704071",
+    "tw_uuid": "27173411-5ab6-4e47-bd17-7e3468bbe604"
+  },
+  "90eb9d54edb307bf": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi FISH_HEADER=\"<span color=\\\"${COLOR_TITLE}\\\">Todofi.sh</span>\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:12.464420",
+    "tw_uuid": "7d158de0-b911-467d-8a2f-cc00d33ec382"
+  },
+  "d0be647a16bd18cc": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi FISH_HEADER} - Configuration files\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:14.218568",
+    "tw_uuid": "84ee97a6-17c7-459e-9bb5-2d1e347ef119"
+  },
+  "acb6ce655f1b4085": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi TXT_CFG_FILE 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:15.959229",
+    "tw_uuid": "860e974b-d2a2-4ec1-b529-27e2252d4bfc"
+  },
+  "04d610b3c119d231": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi TXT_CFG_FILE})|2. Open todofish config file (${CONFIG_FILE})|3. Open current filter file (${FILTER_FILE})\" | \\ 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:17.701770",
+    "tw_uuid": "4dacc20d-bb5a-45ae-a230-7b995c48fcd0"
+  },
+  "cd307a0a2fb2b8cf": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi TXT_CFG_FILE;; 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:19.448293",
+    "tw_uuid": "50c9812e-f3ff-4b2f-811d-43559b4bc584"
+  },
+  "09edb489d4f881a8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi FISH_HEADER} - Version ${VERSION} - Charles Rincheval, April 2021 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:21.252391",
+    "tw_uuid": "f30573f1-ca5c-4d84-8933-06ea081f4b26"
+  },
+  "70bf0ca25985d0c4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi _FILE})|5. Open done.txt (${DONE_FILE})|6. See configuration files\" | \\ 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:23.006216",
+    "tw_uuid": "7a88b310-c438-4600-aa68-441fd7ae6586"
+  },
+  "52b2d0b7383464d0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi _FILE;; 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:24.750100",
+    "tw_uuid": "ca593934-6fa5-4d58-a51b-24833c216606"
+  },
+  "a9ebacca40dc5ae5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi FISH_HEADER} - <span color='${COLOR_SHORTCUT}'>${SHORTCUT_HELP}</span> for help - $count_string $current_filter\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:26.516735",
+    "tw_uuid": "4ad59dda-98b0-4743-8b34-11c7a3922018"
+  },
+  "b99c76d0e2f09198": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi TXT_CFG_FILE=$OPTARG;; 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:28.282207",
+    "tw_uuid": "f6cd82c4-861f-4106-acf6-9cc4d515af8c"
+  },
+  "59c2eb236ccf6ea8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #tw_cald_sync .txt 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:30.014775",
+    "tw_uuid": "fba2d451-15f7-4030-885e-4e394cb6eca0"
+  },
+  "28f698b6255e87d1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb TXT_CFG_FILE=\"${HOME}/.config/TODO_albums/todo.cfg\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:31.779801",
+    "tw_uuid": "3110678c-638d-4be0-be20-8e774584a9e6"
+  },
+  "1e8dcb4c92aa3eec": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb _albums/todofish.conf\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:33.539958",
+    "tw_uuid": "b57b2333-311c-438c-b41f-179da9d05edd"
+  },
+  "392052474df75540": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb _BIN=$(command -v todo-txt || command -v todo.sh) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:35.315826",
+    "tw_uuid": "761a1547-c9ea-4bac-9f20-791e1459ec31"
+  },
+  "4680d3a791141fd5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb _BIN\" ]]; then 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:37.069658",
+    "tw_uuid": "7e0bdeb7-b16d-4c16-a0de-7a8a7cf9af3b"
+  },
+  "4eba4c8b646db232": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb _BIN -p -d \"$TODOTXT_CFG_FILE\" \"$@\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:38.838703",
+    "tw_uuid": "29b4eea1-343b-4b3d-b9c0-65c6e1ae3573"
+  },
+  "347248e888a35249": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb TXT_VERBOSE=0 runtodo_verbose \"$@\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:40.618804",
+    "tw_uuid": "3aaae6b0-448f-408b-a568-d1111e570031"
+  },
+  "244aa7e056f6a8ec": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb FISH_HEADER=\"<span color=\\\"${COLOR_TITLE}\\\">Todofi.sh</span>\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:42.364422",
+    "tw_uuid": "590dbbc7-e79c-4053-aefa-89fa9c325680"
+  },
+  "0caea2ed220a137a": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb FISH_HEADER} - Configuration files\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:44.127257",
+    "tw_uuid": "f9e6983a-4dd9-44a5-99d1-43eb7cc8c63d"
+  },
+  "27a033f560e69c51": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb TXT_CFG_FILE 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:45.882979",
+    "tw_uuid": "e041f76b-39eb-4735-af43-7998fce63e9c"
+  },
+  "5fcc2b059c6918f8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb TXT_CFG_FILE})|2. Open todofish config file (${CONFIG_FILE})|3. Open current filter file (${FILTER_FILE})\" | \\ 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:47.597454",
+    "tw_uuid": "f6fc9f3e-203f-4eaf-9808-d538f0e61890"
+  },
+  "c57d53179c3a686e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb TXT_CFG_FILE;; 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:49.336805",
+    "tw_uuid": "ff5c0abe-ee64-40c9-9385-4e9242cea2e3"
+  },
+  "f0ceb27c5826fa6f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb FISH_HEADER} - Version ${VERSION} - Charles Rincheval, April 2021 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:51.098097",
+    "tw_uuid": "869d8a38-4166-4dc8-855c-16b022940e83"
+  },
+  "4b1c6782b1d7871f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb _FILE})|5. Open done.txt (${DONE_FILE})|6. See configuration files\" | \\ 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:52.857916",
+    "tw_uuid": "8f434f29-aa1e-414f-bcac-e50a262e8803"
+  },
+  "14b623b0619b1fcf": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb _FILE;; 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:54.632271",
+    "tw_uuid": "b5d46859-8a52-472c-a28b-7367837a8a4e"
+  },
+  "fe7a4a9f51489f52": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb FISH_HEADER} - <span color='${COLOR_SHORTCUT}'>${SHORTCUT_HELP}</span> for help - $count_string $current_filter\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:56.390007",
+    "tw_uuid": "e4ff2423-2445-467d-bd63-1cd162bc15d7"
+  },
+  "d7e60741f76f8628": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #todofi_alb TXT_CFG_FILE=$OPTARG;; 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:58.149439",
+    "tw_uuid": "cc3167da-f8ed-4cc0-878e-5a7888895bf4"
+  },
+  "47b8865261a5c9a0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #escuchar /escuchado.m3u 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:20:59.930928",
+    "tw_uuid": "3d8849a9-f420-4aa5-ad87-6171f0a5f42d"
+  },
+  "62a398ae7accb464": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #escuchar /cosecha_\"${fecha_cosecha}\".m3u 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:01.696786",
+    "tw_uuid": "a7c09b76-7585-4d12-ade9-68be1563fadc"
+  },
+  "4d1f034542f2bca5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #escuchar /escuchado.m3u /mnt/A26A-AAE7/FTP/Markor/TODO/\"${genero}\".m3u > test1.tmp && mv test1.tmp /mnt/A26A-AAE7/FTP/Markor/TODO/\"${genero}\".m3u 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:03.452267",
+    "tw_uuid": "f5c8aa39-8824-415f-9f98-0a9809609318"
+  },
+  "c77e18d1ae4749e1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #escuchar /\"${genero}\".m3u 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:05.251073",
+    "tw_uuid": "7ddb2448-a046-435b-9cca-c80aa023ba21"
+  },
+  "b4b8bbf6626fe88b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #escuchar /todo.txt | grep -i \"${genero}\" \"${1}\" | awk '{print $2}' | grep \"http\" \"${1}\" > /mnt/A26A-AAE7/FTP/Markor/TODO/\"${genero}\".m3u 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:07.040280",
+    "tw_uuid": "027da192-b917-4036-9ce9-3bd654fec50d"
+  },
+  "faeabf9b605a3133": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd _DIR = Path(\"/mnt/windows/FTP/Wiki/Obsidian/Important/todotxt/todo\")  # CHANGE if needed 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:08.800437",
+    "tw_uuid": "5d0b9754-8892-4f07-9961-e095f19c8bea"
+  },
+  "bdbe865c36bcffea": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd _DIR_ROOT = Path(\"/mnt/windows/FTP/Wiki/Obsidian/Important/todotxt/\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:10.546790",
+    "tw_uuid": "6f0ce709-2786-43be-87e5-9a38b704d3dc"
+  },
+  "f34000c2c4a72cf8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd MAN_FILE = Path(f\"{HOME}/Scripts/.content/logs/todoman_tasks_temp.txt\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:12.280998",
+    "tw_uuid": "f586aff9-5e3c-4593-aacc-23bb7dfc03fe"
+  },
+  "b5ace7cd7d7b59ca": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd S de scripts y los añada a todotxt 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:14.046107",
+    "tw_uuid": "cb28485c-3770-4947-9cec-4de75c982cf6"
+  },
+  "b21e1544dcf1eab9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd _DIR_ROOT / \"albums\" / \"a_todo.txt\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:15.808740",
+    "tw_uuid": "88fc6338-3bc3-4297-904a-eff187646834"
+  },
+  "1db23b3650ce983e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd _DIR_ROOT / \"todo\" / \"t_todo.todotxt\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:17.530328",
+    "tw_uuid": "a8e50722-6202-4858-90df-8fa741a2dd71"
+  },
+  "edcfc24f558c1b48": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd _DIR_ROOT}/tw_from_{'a' if is_music else 't'}_todo.json\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:19.254953",
+    "tw_uuid": "aa8e5602-b7aa-42b0-af5c-827fe25c9d32"
+  },
+  "b3985be6004fd610": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR = Path(\"/mnt/windows/FTP/Wiki/Obsidian/Important/todotxt/todo\")  # CHANGE!!! 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:21.001276",
+    "tw_uuid": "7af46c1b-4239-4eda-829e-f6b5ca49b466"
+  },
+  "dab63b5c22df93f0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR_ROOT = Path(\"/mnt/windows/FTP/Wiki/Obsidian/Important/todotxt/\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:22.753085",
+    "tw_uuid": "7b3ecb12-a060-4768-9cfd-c983fb5a474c"
+  },
+  "dcd141b64498eed0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR_ROOT / \"temp_export.todotxt\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:24.499099",
+    "tw_uuid": "b4ac796b-7ebd-4e50-a75f-9ef3e6d9f883"
+  },
+  "6c567ca89291d0c1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR_ROOT / \"albums\" / \"a_todo.txt\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:26.263870",
+    "tw_uuid": "080d39a0-0a64-4dac-bfdb-4ae09239c9e0"
+  },
+  "4997ca352a180aed": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR_ROOT / \"todo\" / \"t_todo.todotxt\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:28.138306",
+    "tw_uuid": "338038e7-79db-4e6f-930c-35448ece7a9f"
+  },
+  "d853c4ec2ea702f8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world \\b|[#@]\\S+', '', titulo_ascii).strip() 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:29.942182",
+    "tw_uuid": "4ea107da-ab2d-49ac-9c3b-f5712306d31e"
+  },
+  "a243d7beda9c642c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR_ROOT}/tw_from_t_todo.json\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:31.686720",
+    "tw_uuid": "2b16e44f-4ce7-47c6-8fd9-63d5f7899129"
+  },
+  "162bbb25d45a4835": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bot S los países (sin límites) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:33.415208",
+    "tw_uuid": "aea781bf-5a73-424f-86cf-87fa56478066"
+  },
+  "25f96883657253be": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bot S los conciertos 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:35.195820",
+    "tw_uuid": "cfef50b6-d2a0-435c-94f7-21b595ae05e2"
+  },
+  "0590a112cc98127b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bot S los conciertos encontrados (sin filtrar) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:36.975479",
+    "tw_uuid": "3e8935ce-5587-4915-9a10-460b01ba55f6"
+  },
+  "9256f5fdc939c823": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bot S los conciertos del artista de la base de datos 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:38.713575",
+    "tw_uuid": "4236a3e9-8af6-429e-a807-fafa327f1580"
+  },
+  "d8b27c4f6da148bb": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bot S los conciertos (sin límite de 5) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:40.465285",
+    "tw_uuid": "38a69aed-e5a9-46f7-b895-282926e7cf5b"
+  },
+  "d3859c9de316b6ba": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bot S los callbacks de configuración 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:42.253836",
+    "tw_uuid": "3e09a7a7-322d-44d9-a6c0-4a068539e281"
+  },
+  "a26a789a69bd768e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bot S los conciertos de los artistas seguidos desde la base de datos 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:43.982660",
+    "tw_uuid": "8cd84a62-17b6-47dc-8748-eaee9415c010"
+  },
+  "83e263d368c1ba4e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #database COMPATIBLE: Devuelve una conexión thread-safe 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:45.715902",
+    "tw_uuid": "b875a3cc-9d1f-427f-a3a9-82a493e6282e"
+  },
+  "b071381505c142aa": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #telegram_bot S los países (sin límites) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:47.454527",
+    "tw_uuid": "a43ac005-8cb7-4907-ad73-6cf74fa26f22"
+  },
+  "2d7420261a142b91": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #telegram_bot S los conciertos del artista de la base de datos 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:49.206579",
+    "tw_uuid": "e82e27ca-6f9b-429e-9d9b-cfa4ee5663b3"
+  },
+  "3d95f3260460e4e1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #telegram_bot S tus artistas\\n\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:50.981009",
+    "tw_uuid": "163f965c-d014-45d7-af9b-8ddeb50b2ec8"
+  },
+  "add6b4b71a8bc6a8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #telegram_bot S los conciertos de los artistas seguidos desde la base de datos 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:52.706788",
+    "tw_uuid": "f8cdb26c-927c-400a-a462-b5ca3b86cf75"
+  },
+  "6be4769601d08354": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #concert_search S los conciertos (sin lÃ­mite de 5) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:54.449778",
+    "tw_uuid": "5233ee98-1908-4400-a7db-4ea1e62f5626"
+  },
+  "459b07d51c53b88d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #concert_search S los conciertos 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:56.216831",
+    "tw_uuid": "78b9431a-dd88-4f57-a551-a7a9ec439faf"
+  },
+  "eb29723d3a0aba4f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #notifications S los artistas 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:57.996426",
+    "tw_uuid": "8db4e9ab-48f8-4a46-bc8c-0f22b2db33bc"
+  },
+  "a00157a0a3bfe781": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #notifications S los artistas únicos de la base de datos\"\"\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:21:59.731057",
+    "tw_uuid": "b6242ef3-fcc7-48c2-8d66-d24b3bfb6a46"
+  },
+  "08f280c82aa4746d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #notifications S los conciertos encontrados 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:01.489486",
+    "tw_uuid": "aaa3f333-dc70-4b47-9000-bedfc75dddcb"
+  },
+  "bc2f69825896f3cf": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #notifications S los conciertos futuros agrupados por artista para un usuario\"\"\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:03.215023",
+    "tw_uuid": "a4048712-60d7-4462-9e59-000bfa7fce3a"
+  },
+  "71720b5c9d820807": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #notifications S sus conciertos futuros 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:04.968345",
+    "tw_uuid": "c65dd636-acc4-4aa4-bcb3-38186f17b098"
+  },
+  "f5728c5e6c510407": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #notifications S los conciertos futuros de artistas que tienen nuevos conciertos 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:06.765542",
+    "tw_uuid": "6dc3bd86-abdc-469d-82ac-2cd16556f2cf"
+  },
+  "c3fecee47e493428": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #notifications S los conciertos de este artista como notificados 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:08.536784",
+    "tw_uuid": "d3e70e8a-6e24-4e9e-bed0-edcd0b0db59b"
+  },
+  "a3bcd1407376f80c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #freshrss_html_generator 1: Buscar en el bloque TralbumData 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:10.282051",
+    "tw_uuid": "796a028c-f327-4e6f-a0c1-d199607f20f0"
+  },
+  "ad7bd337f8b5fc7b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #freshrss_html_generator 2: Buscar en EmbedData 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:12.003140",
+    "tw_uuid": "d65b61a6-3b1f-4c4e-b8f3-0ca8c7d4a600"
+  },
+  "aed0e4cf260dedfe": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #freshrss_html_generator 3: Buscar directamente en el HTML 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:13.770155",
+    "tw_uuid": "f1c6c7b4-c4f2-4d28-b888-189f84208b4d"
+  },
+  "6c36854b43109ab4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #freshrss_html_generator 4: Buscar el iframe embed directo 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:15.537268",
+    "tw_uuid": "31689a10-0d43-4da9-b875-ca5b1ddcdbbe"
+  },
+  "4ddde357707f6b05": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main S los enlaces disponibles 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:17.281712",
+    "tw_uuid": "fb3ac89b-07ec-4f60-bc4f-f213add36902"
+  },
+  "3fa19f244a1acdd9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N \\ 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:19.053120",
+    "tw_uuid": "f6451b8e-7865-42c9-a338-eae67ec07fbf"
+  },
+  "2c1b9038d6b2d2ba": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N\" && \"$DB_MASTODON\" != \"NULL\" && \"$DB_MASTODON\" != \"\" ]]; then 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:20.832122",
+    "tw_uuid": "e085639d-4f93-4c1a-986c-55469f243049"
+  },
+  "91c98c65688a98c6": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N=\"[![mastodon](../links/svg/mastodon.png (mastodon))]($DB_MASTODON)\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:22.619279",
+    "tw_uuid": "229a66fe-674f-4fd4-ba40-c85b6a1152ee"
+  },
+  "93fef5e759cf7458": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N=\"<!-- [![mastodon](../links/svg/mastodon.png (mastodon))](not_in_db) -->\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:24.358910",
+    "tw_uuid": "2df3c67d-c459-4077-80d7-a5535d24a475"
+  },
+  "43a5910edd200387": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main S los enlaces desde base de datos...\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:26.185636",
+    "tw_uuid": "989f74b0-3ba1-4d75-abe0-9c921f1d34cf"
+  },
+  "f48dc959bc3d66ca": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:27.982867",
+    "tw_uuid": "da065a7a-1bc4-4fd6-909f-4361d0b142ef"
+  },
+  "0cd14b4c69157148": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N\" \"$LINK_BLUESKY\" \"$LINK_TUMBLR\" \"$LINK_MYSPACE\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:29.755536",
+    "tw_uuid": "ef2afe3e-686c-43c7-a82b-555635affb4e"
+  },
+  "06d3570d215d0384": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #musicbrainz intentarlo con la api 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:31.521578",
+    "tw_uuid": "c7c48ced-c9de-4518-9722-f30138e49df1"
+  },
+  "c30f951fa36ea083": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #update_database S los scrobbles') 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:33.341824",
+    "tw_uuid": "c94c60e7-277b-4520-a69a-e9e483f1c0ca"
+  },
+  "c484bf05dc8d0e2e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #README S los correos (incluyendo leídos) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:35.128942",
+    "tw_uuid": "45aab150-7e95-429b-8ac5-84e30ef38b45"
+  },
+  "4a258b219dc3502e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #imap_bandcap_generator_offline 1: Buscar en el bloque TralbumData (más común) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:36.913499",
+    "tw_uuid": "724d869d-4979-44af-a5be-4af4f17fd882"
+  },
+  "2c2f8b37b392d663": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #imap_bandcap_generator_offline 2: Buscar en window.pagedata o data attributes 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:38.694515",
+    "tw_uuid": "41a85a9a-7a52-4332-a14a-53934d9e8bf9"
+  },
+  "c333d4272e13c04f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #imap_bandcap_generator_offline 3: Buscar directamente \"album_id\" o \"track_id\" en cualquier parte 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:40.485965",
+    "tw_uuid": "57a7e9fa-1242-4799-b5a3-c32599100597"
+  },
+  "a4defd438b77a874": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #imap_bandcap_generator_offline 4: Buscar el iframe embed directo (si ya está en la página) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:42.259103",
+    "tw_uuid": "9f6c6227-7049-462e-858c-dfa3a89dd9b2"
+  },
+  "56f235576a865492": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #imap_bandcap_generator_offline 5: Buscar en el código JavaScript 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:44.020609",
+    "tw_uuid": "6e5c3f60-ed1a-43e5-a438-cc197d7211a3"
+  },
+  "208cfeb2fd9033b4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #imap_bandcap_generator_offline S los géneros (existentes + nuevos) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:45.787073",
+    "tw_uuid": "60d9d847-d181-4900-bae0-812d972f80d8"
+  },
+  "593d60b6eb82163e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_export_to_json S los correos (leídos y no leídos)...\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:47.539209",
+    "tw_uuid": "6fb85033-6908-49ee-98c8-906ef4b3c77d"
+  },
+  "91f34c2bffc118e0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_imap_generator S los correos (leídos y no leídos)...\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:49.329372",
+    "tw_uuid": "94a80fb9-c5e4-4883-845c-424ba45085bc"
+  },
+  "c8191f2c7fe3234b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_imap_generator 1: Buscar en el bloque TralbumData (más común) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:51.103370",
+    "tw_uuid": "a2465d2c-8877-4776-9582-bdb9858782ef"
+  },
+  "57abc36586d108ce": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_imap_generator 2: Buscar en EmbedData 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:52.859942",
+    "tw_uuid": "7ed1978c-9433-4675-8312-61f063876fe2"
+  },
+  "757e8a02b3fff02b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_imap_generator 3: Buscar directamente en el HTML 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:54.615112",
+    "tw_uuid": "e30866b5-17d9-4f58-974a-3fb4713e3c7a"
+  },
+  "eed81e09a257b64f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_imap_generator 4: Buscar el iframe embed directo 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:56.372332",
+    "tw_uuid": "608c2aea-444f-448b-bfe7-a7819c5b0573"
+  },
+  "9a0a6ba3b7aaf1c0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_html_generator 1: Buscar en el bloque TralbumData (más común) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:58.155295",
+    "tw_uuid": "47fc5411-8ff4-4b6d-a61a-a1ad9bc6a4de"
+  },
+  "46abc9f2b8311bee": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_html_generator 2: Buscar en window.pagedata o data attributes 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:22:59.960934",
+    "tw_uuid": "5b0fc7f0-333e-40c9-8515-d9eb9691e6fe"
+  },
+  "7796a98bdcf1029d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_html_generator 3: Buscar directamente \"album_id\" o \"track_id\" en cualquier parte 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:01.724153",
+    "tw_uuid": "4e4e7c67-e5a3-452e-9f1e-7e6e159e55a4"
+  },
+  "ac114b8bcd078fb0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_html_generator 4: Buscar el iframe embed directo (si ya está en la página) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:03.475403",
+    "tw_uuid": "d10434c6-30d1-41e8-a4b5-049239a6c50a"
+  },
+  "930881de270b8400": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_html_generator 5: Buscar en el código JavaScript 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:05.312655",
+    "tw_uuid": "4aa7dff1-ecac-4dc9-b179-940d4c27c6a8"
+  },
+  "3a5a11988caf0e46": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bc_html_generator S los géneros (existentes + nuevos) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:07.132750",
+    "tw_uuid": "d661fb6c-9dbf-4b5d-a64d-e3a56cbeef86"
+  },
+  "ee9285ac4d109b11": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:08.862500",
+    "tw_uuid": "6a6e7438-70eb-4090-b08f-808189fcc905"
+  },
+  "8e609add8e383c25": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #add_item_to_playlist All. WIP 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:10.579271",
+    "tw_uuid": "99e89138-d135-4875-bf14-53f5f06ef40a"
+  },
+  "6510c48f4873f3a3": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #artistas_en_bluesky #   Modificar la ruta absoluta /home/huan/Scripts/.content/artistas.txt y home/huan/Scripts/.content/resultados_bluesky.txt 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:12.334553",
+    "tw_uuid": "c0337570-f2ae-4a53-961b-82c7bfd08469"
+  },
+  "820f87d57feba15c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #sp_sync_mixxx 1: Intentar leer tags de metadatos (PREFERIDO) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:14.081877",
+    "tw_uuid": "50f8670f-7ced-4955-9afa-93ef61e9dc25"
+  },
+  "16c124995eb9ec04": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #sp_sync_mixxx 2: Fallback - parsear nombre de archivo 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:15.815402",
+    "tw_uuid": "810d555e-8112-4cea-9773-d5a236dd8327"
+  },
+  "b7c203d5166e67fb": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s del calendario de tareas (CALENDAR_TASKS). 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:17.597775",
+    "tw_uuid": "bd0aa990-cdb7-4f29-bcef-a83a9ede5b29"
+  },
+  "a5e4686d2f9a9ae5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas , no se consulta Last.fm) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:19.409580",
+    "tw_uuid": "d11987ca-5676-4981-80eb-1382dc3c05b9"
+  },
+  "4e3b1d8dc35d0735": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas S los VTODOs del calendario de tareas (CALENDAR_TASKS). 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:21.178003",
+    "tw_uuid": "a2388cb2-4d60-45f6-9f7a-53646e2ac1b1"
+  },
+  "8a8b13b188054f72": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas . 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:22.922753",
+    "tw_uuid": "85a6b143-a5b1-43bc-a1b5-86adb8ed6112"
+  },
+  "b503a4a3651a3c16": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s sin DUE → asigna DUE = DTSTART + 3 meses. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:24.681246",
+    "tw_uuid": "09b1f9aa-42b5-4b6d-adc9-b58544e49699"
+  },
+  "cfad9495225234e4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas correspondiente → crea VTODO en CALENDAR_TASKS. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:26.443825",
+    "tw_uuid": "e4a5690b-c6f4-4822-a87c-793efe84f267"
+  },
+  "784af5a8d38c0c63": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas (loop principal): 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:28.215830",
+    "tw_uuid": "dfff75d5-befb-48c3-9bf4-fd4fbb24bc8f"
+  },
+  "54ec0c0d224715b5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas ya tiene COMPLETED → saltar paso Last.fm. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:29.972184",
+    "tw_uuid": "e0ae847f-053d-4db4-8925-282e081d1025"
+  },
+  "c34b4872c9f48fb3": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas COMPLETED + actualiza DB. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:31.736620",
+    "tw_uuid": "bf042b58-b68a-4a8c-8294-3ca3c06e51ea"
+  },
+  "767e5f0fc7f32761": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:33.533629",
+    "tw_uuid": "03b53802-2e17-48fb-940c-e293dd07236e"
+  },
+  "2d458993f77ee6c8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas \": 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:35.341059",
+    "tw_uuid": "077419c2-6726-4567-be3a-cb26c0c08b50"
+  },
+  "382383fbb6fc1919": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas S 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:37.080428",
+    "tw_uuid": "b403ff24-ad84-45db-828b-de52aa67f769"
+  },
+  "a78290d6b4ee8639": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas sin DTSTART pero con DUE, asigna DTSTART = DUE − 3 meses 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:38.847203",
+    "tw_uuid": "8e2b6f99-84e5-402b-b462-f358928a7dba"
+  },
+  "7ae6426441c14c1c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas que tiene DTSTART pero carece de DUE, asigna 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:40.580314",
+    "tw_uuid": "4de51da8-5f26-49e3-b62d-17e621d611ed"
+  },
+  "baff44e8520ee381": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas en el calendario de tareas. Retorna href o None.\"\"\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:42.331012",
+    "tw_uuid": "a8a285af-2203-4085-8acd-ecb99bf8d2db"
+  },
+  "b31a45045520c8d3": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas {e}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:44.108792",
+    "tw_uuid": "1f44311a-609d-4da2-8edd-460bad79bc92"
+  },
+  "7e850c49324e37f9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s del calendario de tareas.\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:45.848212",
+    "tw_uuid": "0ed62e96-58b2-4b8f-be71-95f0bdc1ed52"
+  },
+  "3e7e8911860ddc94": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s...\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:47.571216",
+    "tw_uuid": "a30b3389-3c5a-4002-abb3-14fa5e6f4809"
+  },
+  "e7c821adbd31ce4c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas , no solo los del rango --since. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:49.319406",
+    "tw_uuid": "a512dbbd-c790-4365-bcd8-d720b19eacad"
+  },
+  "d484354c12d952a0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s total:       {len(tasks)}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:51.053085",
+    "tw_uuid": "a66b7b24-6249-4080-8912-314e5177a501"
+  },
+  "4c0f2bde42bb421e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s sin DUE ──────────────────────────────────────────── 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:52.788678",
+    "tw_uuid": "81b5381e-d5e0-4758-809a-fe12a05dc262"
+  },
+  "1a0d530c0b7cce18": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s sin DUE...\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:54.559862",
+    "tw_uuid": "692a59ba-4622-4383-8f73-806ebc9cf9fc"
+  },
+  "534d5634c16634cd": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas (s) corregidos (DUE = DTSTART + 3 meses)\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:56.331585",
+    "tw_uuid": "fdac895b-57a0-466a-b5ff-9d641c0c52e7"
+  },
+  "e500700b2257c0b8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s que reparar\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:58.097702",
+    "tw_uuid": "1e28a5d5-4cc3-4b0e-8ec9-5f880da3059c"
+  },
+  "4f80ec0cbc65a14f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s para VEVENTs en rango sin tarea ────────────────────── 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:23:59.828429",
+    "tw_uuid": "58001c57-bbfe-492d-9288-36766570e4a9"
+  },
+  "e701dae329b06229": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas ...\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:01.573315",
+    "tw_uuid": "c894cd06-9235-4797-b395-6d1c4824cead"
+  },
+  "4dc127475c489cc4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas , nada que crear 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:03.350621",
+    "tw_uuid": "9e3a9165-c9bb-4639-a2a6-c42ba9f7c536"
+  },
+  "6cc458c4241cf52d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas → {artist} — {album} ({release_date})\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:05.138299",
+    "tw_uuid": "d9e5fe64-2559-4470-bbb4-97425578f5e3"
+  },
+  "46960bc90d4db98a": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas creado: {href}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:06.915356",
+    "tw_uuid": "176e3f98-0608-45fe-ae19-0df0e11c15fd"
+  },
+  "6d0e8f716c115155": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas , se salta\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:08.674042",
+    "tw_uuid": "a1582433-35dc-4f71-b7a3-1c463f5f27ea"
+  },
+  "a272e291f1770262": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas \") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:10.448199",
+    "tw_uuid": "f02375c8-1795-47de-83de-a0869c7f5fb6"
+  },
+  "e1c44b9935e8fa49": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas a la vez ───────────────────────────────── 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:12.200709",
+    "tw_uuid": "eb6b24d8-6de6-4028-a074-365e17c21e71"
+  },
+  "bf92285a06d8646b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas (s) como fuente de verdad...\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:13.955647",
+    "tw_uuid": "cebfd511-faa1-4986-ace4-12d9bd70a331"
+  },
+  "3b67c803c40b77c3": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas (fuente de verdad) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:15.698156",
+    "tw_uuid": "ec692197-efae-4eb1-919d-c97ae5c8f6f9"
+  },
+  "dd2399b8ddc47ff8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas listened_date = task.get(\"listened_date\")   # COMPLETED del VTODO 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:17.453746",
+    "tw_uuid": "39d6fe5c-6436-44bd-8254-e71d6176c0a2"
+  },
+  "36746af67766939b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas DTSTART actualizado con fecha Airsonic\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:19.246377",
+    "tw_uuid": "7c590b8e-5364-47a0-8bf9-5b724f7046f8"
+  },
+  "2f4fd138c003bc1a": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas con fecha Airsonic: {e}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:20.999543",
+    "tw_uuid": "bd111a12-0779-4baf-a71d-f9e81349637a"
+  },
+  "e4f113557b629ebf": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas ─────────────────── 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:22.776469",
+    "tw_uuid": "bf2d766f-a54b-40b6-837d-344ebb63bdfe"
+  },
+  "4759c11c7862c388": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas ya está completado → no consultar Last.fm ──────── 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:24.571689",
+    "tw_uuid": "e82badba-e8ae-484a-b720-9b3a71b81cc1"
+  },
+  "d8ae8057786bc664": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas marcado COMPLETED\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:26.304140",
+    "tw_uuid": "60718397-8e91-40a4-ae4b-9ed93dce6c05"
+  },
+  "29d4a03f1ffdde0f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s procesados:         {stats['db_updated']}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:28.072041",
+    "tw_uuid": "aca53927-d72e-4278-9070-9a7a13634f9b"
+  },
+  "452f43503fad63e3": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s creados:            {stats['vtodo_created']}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:29.847222",
+    "tw_uuid": "6fdf59b9-a204-4003-86e8-cd4eca7cbce7"
+  },
+  "e7327d462fb59289": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #extraer_estadisticas from the calendar. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:31.606754",
+    "tw_uuid": "4e0b5fcf-eb3b-4d30-8055-a61d7b3b59b7"
+  },
+  "c10fe5f1e8a06b2d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #extraer_estadisticas \": 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:33.371245",
+    "tw_uuid": "e21fa4ec-d0ed-4344-bb50-e1afda0c0440"
+  },
+  "476aa396d8363a8e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #extraer_estadisticas (purchases): {len(tasks)}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:35.136316",
+    "tw_uuid": "0c2f1ad2-9bf1-4f09-a3a6-69b9d87bb0a0"
+  },
+  "34862722d3ae97da": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db en Radicale  → Airsonic (getStarred2) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:36.917245",
+    "tw_uuid": "ca131dc4-cc3c-4129-ae61-49bb1a28e257"
+  },
+  "d4a77ecca3a8ed18": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db COMPLETED en Radicale → Last.fm DB 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:38.671475",
+    "tw_uuid": "40111594-fae3-4d74-823a-932c19319537"
+  },
+  "70fc42dcfa149112": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db ) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:40.439211",
+    "tw_uuid": "b8b793a3-6169-44a0-bccc-80379e9eec21"
+  },
+  "73ba83698b924934": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db ). 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:42.194950",
+    "tw_uuid": "63cac8b3-39b1-43ad-a513-1d4269b88945"
+  },
+  "d1e674f12664e31f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db s (purchase / listened) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:43.958705",
+    "tw_uuid": "40d8ca0b-a2fc-498d-b702-936d485cc6f1"
+  },
+  "f711b02d15018d70": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db s de Radicale...\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:45.701083",
+    "tw_uuid": "f3ebea6f-97bc-48ba-a47a-e3225dcac1bb"
+  },
+  "476fcf073851cd47": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db \") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:47.486390",
+    "tw_uuid": "e0dd84aa-d0ff-4a5b-bb07-ad85096bfbf3"
+  },
+  "74a185633bc7aa6f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db \": 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:49.246823",
+    "tw_uuid": "ded50ad5-308b-491d-ab2c-89f74e010b42"
+  },
+  "f444554c934712c6": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db s encontrados\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:51.016114",
+    "tw_uuid": "d1a0eb77-f830-4dcb-9103-5f1dd13093b4"
+  },
+  "bd42dd40e48d413f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db que coincida con artista+álbum (fuzzy).\"\"\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:52.783472",
+    "tw_uuid": "2d5cc5fd-d771-483b-83f0-04f91f3f2dde"
+  },
+  "3bc3ddf4787f8d97": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db en Radicale añadiendo COMPLETED + STATUS:COMPLETED.\"\"\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:54.534609",
+    "tw_uuid": "929b5316-1dbc-4131-8133-133e89360939"
+  },
+  "a100b0b2538c7487": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db {e}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:56.318927",
+    "tw_uuid": "dcb22ee1-835e-47e0-8195-2ad197d48525"
+  },
+  "edc0c3b9e76b4160": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db vtodo = radicale_vtodo(artist, album) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:58.087075",
+    "tw_uuid": "ab813f24-883c-46b4-9e47-89c46c59b45d"
+  },
+  "c5b4e91783b1309f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db )\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:24:59.839907",
+    "tw_uuid": "efa08dd3-0fdb-40c3-aac8-2f39996ed9ec"
+  },
+  "8f963c0c350da20f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db ya completado en Radicale 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:01.649873",
+    "tw_uuid": "e9792902-7b54-4a0a-8bf3-eb9a88a42541"
+  },
+  "b63686e36594a144": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db COMPLETED)\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:03.429783",
+    "tw_uuid": "a603f8be-fa1f-4b70-b087-bf8c741f1bfb"
+  },
+  "2a36926c48ad1bf9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db como completado en Radicale 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:05.203215",
+    "tw_uuid": "06e45fe7-967a-4356-abee-202ba9d873cb"
+  },
+  "128b1365363a23f3": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db marcado COMPLETED en Radicale\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:06.983133",
+    "tw_uuid": "877573fa-7bd9-4aef-89e4-f18dcffc040c"
+  },
+  "a48d3167a8139ebe": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db en Radicale\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:08.748741",
+    "tw_uuid": "a58ac63c-d17e-4db4-95a4-a064aa5b0de4"
+  },
+  "085ed21cb747373a": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #repair_stats_db se marcaría COMPLETED en Radicale\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:10.498599",
+    "tw_uuid": "9bd10539-9348-436f-993c-18c105c3eb7c"
+  },
+  "a1d879662b98fa6c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums ) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:12.290174",
+    "tw_uuid": "e790de89-154e-4eee-bcdd-d8293f921d5d"
+  },
+  "2375d8a93b4ec7d2": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums con el mismo SUMMARY. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:14.037670",
+    "tw_uuid": "92ea4f3e-43ff-47a0-a12c-92220b671da2"
+  },
+  "4b107017f78f0c90": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums → lo crea en Radicale con DTSTART = release_date 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:15.778716",
+    "tw_uuid": "453d8d3c-b88c-412b-afe5-e04ab5cff75e"
+  },
+  "c4b69f22f282dab5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums no tiene COMPLETED → actualiza en 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:17.524118",
+    "tw_uuid": "ca0ebaf5-8049-4eb1-8041-6ad43ca64c5c"
+  },
+  "78fe868d3ea61d2c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums s. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:19.288671",
+    "tw_uuid": "6c8b0fa9-47c9-4c98-a852-3a0fce24d3f7"
+  },
+  "3f2ae64e2d97ad81": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums \": 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:21.084819",
+    "tw_uuid": "f738302c-d415-442d-b94f-72a76daa203b"
+  },
+  "c492ff6ae214039f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums CREATION 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:22.857868",
+    "tw_uuid": "8ecfbd91-50b9-492f-9eaf-9dd751e99a6b"
+  },
+  "ef93342a2930b117": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums . 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:24.681755",
+    "tw_uuid": "b93580ce-55e8-4309-b05a-bb8384de827e"
+  },
+  "10be135a1aaec5ea": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums en Radicale. Devuelve el href donde se creó, o None. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:26.461426",
+    "tw_uuid": "619d1c4f-14ba-4e63-a5b7-b2a7978ae603"
+  },
+  "80b6ec6a7dcaa01e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums existente añadiendo COMPLETED y STATUS:COMPLETED. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:28.298293",
+    "tw_uuid": "7339ac4a-bd3d-47f8-af7f-57729402692d"
+  },
+  "1b471eba92f22cc3": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums para actualizar: {e}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:30.077274",
+    "tw_uuid": "02f4aa49-033c-4334-935e-17e879458116"
+  },
+  "80676e3b4978d354": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums s...\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:31.877380",
+    "tw_uuid": "8bc7d9bc-25d0-4557-b15d-45c85e8b5439"
+  },
+  "b79686ebd3f2fe7c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums s total:     {len(tasks)}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:33.740151",
+    "tw_uuid": "3fe4b797-c355-40f6-bff2-a51c9a1cb850"
+  },
+  "f1b36a5776e686d0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums si no existe ───────────────────────────────────── 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:35.571144",
+    "tw_uuid": "fe91d05e-138f-4d13-89a4-123f16766bb3"
+  },
+  "fe6d4478103946be": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums → creando (DTSTART={release_date})\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:37.340119",
+    "tw_uuid": "567fb87d-c434-4c8c-a77e-f3f8a72cfdb9"
+  },
+  "17dc05c790c501d4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums creado en {href}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:39.129792",
+    "tw_uuid": "24571bc4-9201-46e2-a3f1-2450b3d03467"
+  },
+  "627ef34facbd57c9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums , se salta\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:40.916399",
+    "tw_uuid": "8c734cd8-a0eb-46ad-9af3-69c945c87c4e"
+  },
+  "c794a1c923334562": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums + CSV + DB para {artist} — {album}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:42.671213",
+    "tw_uuid": "516e304d-e48e-4370-860e-f91737ecafac"
+  },
+  "e7a136d1ffbc7839": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums actualizado (COMPLETED={first_listen.isoformat()})\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:44.482675",
+    "tw_uuid": "af2df9f2-3e84-42da-895f-bfe2a82262d4"
+  },
+  "35767a1a9d6e3518": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums \") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:46.267508",
+    "tw_uuid": "c41c68a2-0567-4bbe-94b5-7a159b0809de"
+  },
+  "6c0eec231a355ff4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #old_albums s creados:           {stats['vtodo_created']}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:48.086326",
+    "tw_uuid": "7881e37a-b422-4620-ac0c-135e92873747"
+  },
+  "da99df297b1f3917": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #eliminar_sin_tarea en Radicale. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:49.899543",
+    "tw_uuid": "aeb92b17-bed8-4963-a25a-baa2f9794a00"
+  },
+  "842ac0a5db1d8a1c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #eliminar_sin_tarea s de Radicale → conjunto de claves (artista, album). 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:51.707777",
+    "tw_uuid": "f30bee19-03dc-40f1-8eb4-29014dbbe34a"
+  },
+  "61a20d4b518c22f2": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #eliminar_sin_tarea s 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:53.535982",
+    "tw_uuid": "e59b1b93-94be-4312-88d3-f0398c3c06bc"
+  },
+  "f66147629cf890ac": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #eliminar_sin_tarea s de Radicale y devuelve un set de 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:55.313217",
+    "tw_uuid": "033ee456-0e7b-4ac4-b4e7-8e352e8a62d2"
+  },
+  "446e2cbb5361730d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #eliminar_sin_tarea \"/> 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:57.134022",
+    "tw_uuid": "151ad572-3dcb-4771-8155-4f2837de0fc9"
+  },
+  "e31353673fa37e5c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #eliminar_sin_tarea \": 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:25:58.926968",
+    "tw_uuid": "45f857ed-91f9-4f35-b727-4737fa640321"
+  },
+  "ff8825ef5953e0d4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #eliminar_sin_tarea en Radicale.\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:00.744288",
+    "tw_uuid": "26c0cb60-11a2-4c38-a909-25a68d8080ee"
+  },
+  "4abadbe5680bf504": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #eliminar_sin_tarea \") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:02.573326",
+    "tw_uuid": "5847ebcd-aed6-47bd-8918-a69023e0743a"
+  },
+  "bf916460e8008bab": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #eliminar_sin_tarea s activos 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:04.429564",
+    "tw_uuid": "0c90e325-dff1-4e94-bb75-2fff4b848fde"
+  },
+  "f0c49f674260b5f0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #eliminar_sin_tarea s de Radicale...\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:06.221987",
+    "tw_uuid": "9607add5-ad07-4be9-9ad8-c1c39b8e2fa4"
+  },
+  "73c19462280de820": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #eliminar_sin_tarea s encontrados.\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:08.016098",
+    "tw_uuid": "375b8efe-3869-4ddd-889a-a3e7473abf1c"
+  },
+  "80fd2eb881c7d1a5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #discos_escuchados_calendario cal = Calendar.from_ical(todo.data) 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:09.788851",
+    "tw_uuid": "2481e7ac-b653-4236-a1f7-2d58c34a54c7"
+  },
+  "5a6b9a9f3f7f0f4e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #discos_escuchados_calendario '): 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:11.607612",
+    "tw_uuid": "b886785d-7ae4-4d76-9a34-7bdd45affcab"
+  },
+  "18dab4ea68e01591": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #deduplicate s 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:13.398878",
+    "tw_uuid": "cfb6e3df-ae04-4cfb-a9ac-2954391b186b"
+  },
+  "cc07c08f6a723587": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #deduplicate ) recuperadas: {len(todos_raw)}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:15.168978",
+    "tw_uuid": "62f4f52f-2dec-489d-aea9-9308ab9ab261"
+  },
+  "a746cc8bfa003d62": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #deduplicate if not hasattr(vcal, 'vtodo'): 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:16.976861",
+    "tw_uuid": "11e96482-cb59-422a-a9ec-e17608e3376a"
+  },
+  "05035ad0baf6f7c7": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #deduplicate --- 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:18.787410",
+    "tw_uuid": "0bfe6f8c-42a3-468e-ad57-27995d88ef10"
+  },
+  "2058f6209b568fa4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #music_on # Notes: 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:20.617574",
+    "tw_uuid": "c2008ba2-e160-4729-b5f9-d5d6454283e6"
+  },
+  "fc4f9e20e0395297": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #README / Roadmap 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:22.459622",
+    "tw_uuid": "06a7d9de-197d-454c-947b-284abf065df1"
+  },
+  "0309b0f14126e8d3": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #deploy_music_web LOCAL 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:24.284167",
+    "tw_uuid": "20c598d6-e3f7-4bbc-a0ab-ec777772bea0"
+  },
+  "e49b2fed7b271597": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_obs_md Manejo de errores 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:26.083300",
+    "tw_uuid": "f40a561f-7f90-4e43-9a47-28f05ac08c08"
+  },
+  "c12f91ee9f79da97": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #db_md_consultas S los tags especificados 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:27.867366",
+    "tw_uuid": "493ce028-75fe-49a6-bb2d-71bace976287"
+  },
+  "775869a1485c1faa": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md or # TODO 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:29.749249",
+    "tw_uuid": "5ae940cc-f6f9-46c4-a842-d0dcb7911fa7"
+  },
+  "0525aed40d671c33": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md comments from file content. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:31.681551",
+    "tw_uuid": "fb537fef-a9bd-4bb2-819f-b99ebc052c31"
+  },
+  "7849c648b2328f73": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md lines 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:33.506335",
+    "tw_uuid": "6a8fe11c-1f7f-4f65-b142-4b9e6ac30b44"
+  },
+  "4880fface5bb7dba": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md comments with or without # 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:35.308134",
+    "tw_uuid": "8016e721-e730-4508-81b0-ed81e367bd2f"
+  },
+  "7ce468d561d199e1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md ?\\s*(.+)',  # Matches #TODO: or # TODO 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:37.133461",
+    "tw_uuid": "bdf50646-0e37-4552-b0d8-2ae17f2e3a94"
+  },
+  "e1a6d90cafc0a902": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md ?\\s*(.+)'    # Matches TODO: without # 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:38.946579",
+    "tw_uuid": "88d3c71b-9789-4077-93f1-8c112f881ecf"
+  },
+  "c49164ea7cee5880": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s to the task file. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:40.748393",
+    "tw_uuid": "580a012b-0a10-47e8-aba0-6f5f6ee29705"
+  },
+  "ab1f5237a96d46a8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md entries 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:42.575360",
+    "tw_uuid": "58b462d9-1960-433d-a71c-5497bc9e3b8c"
+  },
+  "f95cbfec6e3b79be": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md #{filename_tag} {todo} 🛫 {today} 📅 {three_months_later}\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:44.370196",
+    "tw_uuid": "5b8d427e-8819-46aa-8307-e942be277ba4"
+  },
+  "866132c7cefde9c5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s if they don't already exist 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:46.151323",
+    "tw_uuid": "36602750-884e-41a9-812f-38370626a6c0"
+  },
+  "c5786c453fbf3a59": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:47.936967",
+    "tw_uuid": "5e3794a0-267b-4cb8-9aee-15518b35a7f7"
+  },
+  "022a67e687933d8e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s to task file if any exist 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:49.733995",
+    "tw_uuid": "a472cff8-7e94-4cf4-b60b-2f80848c5a9f"
+  },
+  "61466bfb796f9e42": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s from {rel_path}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:51.560907",
+    "tw_uuid": "ec72a675-d5ac-46ba-b023-a7fff98aade4"
+  },
+  "4340f8c43fc36ed2": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s from {rel_path}: {e}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:53.360389",
+    "tw_uuid": "6ea61919-5085-4338-95ae-85946abbcc4e"
+  },
+  "23f18b21b0dac498": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md or # TODO 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:55.183836",
+    "tw_uuid": "8949dfca-fa73-4d57-b038-9d4a7506546d"
+  },
+  "5701b5d63f47184d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md comments from file content. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:56.984987",
+    "tw_uuid": "5d46ef90-bddd-49b0-9eb0-3718693624b5"
+  },
+  "5b5820ddf1584b67": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md lines 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:26:58.790711",
+    "tw_uuid": "e56fe582-83b5-4bf7-ab7c-1263a43bdf25"
+  },
+  "0d884d6514cd28a1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md comments with or without # 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:00.589354",
+    "tw_uuid": "ce64e3e2-106f-4b6c-8fba-c89833b6fdbc"
+  },
+  "02246565ea948d31": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md ?\\s*(.+)',  # Matches #TODO: or # TODO 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:02.412547",
+    "tw_uuid": "d89a99e3-28c7-4097-8bea-5bcafa4f8c6a"
+  },
+  "5b23b273010ee07d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md ?\\s*(.+)'    # Matches TODO: without # 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:04.200650",
+    "tw_uuid": "c5716f53-9d47-4e9a-a4c4-ae33b493f9a0"
+  },
+  "04a3190820b421ef": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md s to the task file. 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:05.983366",
+    "tw_uuid": "d7203a63-7cc1-43ae-94b2-658db8051389"
+  },
+  "a97ec657bb18363f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md entries 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:07.795426",
+    "tw_uuid": "b9caa257-e924-4138-9571-8ec8fce6f55b"
+  },
+  "f8fba82c65ba8ddb": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md #{filename_tag} {todo} 🛫 {today} 📅 {three_months_later}\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:09.632410",
+    "tw_uuid": "a5ec5571-33a4-4fe2-9e5b-3035705b8da2"
+  },
+  "656c0cbcce0927a0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md s if they don't already exist 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:11.447868",
+    "tw_uuid": "3090cd15-79c5-4657-9815-95ad810aeeab"
+  },
+  "14251259ceb81247": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md s después de actualizar 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:13.250955",
+    "tw_uuid": "fd7831a2-4b11-4dfe-b5e4-67a49d5d3378"
+  },
+  "3457003240fdb97c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md s extraídos de {rel_path}\") 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:15.002351",
+    "tw_uuid": "b49eb2d3-601b-40d5-874f-3ca1453431de"
+  },
+  "512b47107d564cc9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #arch_docker S los contenedores detenidos? (s/n)\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:16.806192",
+    "tw_uuid": "582e304d-894e-4f84-b78f-3db966d608ae"
+  },
+  "82320a9e0ba43ffe": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #yt_busqueda Change termite 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:18.644178",
+    "tw_uuid": "63fae8f5-821f-4e73-871d-5f4d09c389bc"
+  },
+  "930cd640de26336c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #README / Mejoras Futuras 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:20.451551",
+    "tw_uuid": "d4d43ff4-3257-41af-8a99-88edbbcf5af5"
+  },
+  "04900b2f26be3125": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_post S los blogs...\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:22.235572",
+    "tw_uuid": "53c8a7da-a946-4ff4-9866-4cfe6af06b18"
+  },
+  "6592bbca2362cb7d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #dmenu_dotfiles_old todoman 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:24.046753",
+    "tw_uuid": "f8adfa78-5bf8-4fd4-ac0e-ccd8a9fbc685"
+  },
+  "6fdad5be71705630": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #dmenu_edit_scripts #   Change helix for \"$editor\" 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:25.864975",
+    "tw_uuid": "7c620ce2-e67f-4c7b-9d2a-7a178cdc138e"
+  },
+  "a4924a524abb07a6": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #dmenu_search # Notes: 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:27.685642",
+    "tw_uuid": "86d22e3a-e63e-4227-9e0a-4e23b7fae79c"
+  },
+  "489bf966d8fc2e1f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #dmenu_mpd # Notes: gpt powered ='( 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:29.488826",
+    "tw_uuid": "5cd24789-2d77-4551-bd51-bbfa66fa4f04"
+  },
+  "0d465512f3f26d3f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #fuzzy_funcional - No muestra coincidencias por contenido 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:31.315421",
+    "tw_uuid": "03829872-a6c1-4381-a30d-a270d77802d1"
+  },
+  "4c62ed528ae21f8e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #canciones # Notes: 🛫 2026-06-15 📅 2026-09-13",
+    "status": "TODO",
+    "created": "2026-06-15T23:27:33.113994",
+    "tw_uuid": "507e8d3a-5bf1-48ed-b93f-0d2ec5fb795d"
+  },
+  "2674f28daafb467f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #deduplicate cal = Calendar.from_ical(todo.data) 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T12:49:09.216124",
+    "tw_uuid": "c4b15597-e71e-4787-acdb-eb676706ae3f"
+  },
+  "3bfd420805680be6": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #deduplicate '): 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T12:49:10.845089",
+    "tw_uuid": "7aa16d50-377e-4654-abbb-46b79625cd1b"
+  },
+  "c87ad2f2706eaaf7": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #deduplicate s 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T12:49:12.473926",
+    "tw_uuid": "a137faab-2df4-4bbb-bbec-dbdf802ef0c9"
+  },
+  "b8cae668bacda992": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #deduplicate ) recuperadas: {len(todos_raw)}\") 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T12:49:14.129822",
+    "tw_uuid": "b12b95b8-0dfc-4539-9038-b5990765ce88"
+  },
+  "8df1833ced28f7af": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #deduplicate if not hasattr(vcal, 'vtodo'): 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T12:49:15.817502",
+    "tw_uuid": "0a4f1a13-5e4f-4086-8b17-8b0838b6005d"
+  },
+  "ef44d3a45d2fbbd7": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #deduplicate --- 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T12:49:17.477927",
+    "tw_uuid": "a0e8473b-9d5e-40bb-9647-ceb40461ba23"
+  },
+  "6e384cc8e1ee281c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #enlaces_artista_album - arreglar spotify url e id de album 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T15:52:09.456288",
+    "tw_uuid": "a6eb97a5-d107-4126-a0ff-a5a1c5edd08b"
+  },
+  "e386307e1fb776ae": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #redes_sociales MÁS ROBUSTO 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T15:52:11.277786",
+    "tw_uuid": "1a07381c-b03f-4a50-924e-15c6adf0dfe3"
+  },
+  "62ff0777a3d49b12": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mb_sellos S los sellos? Esto puede tardar y generar muchas solicitudes a MusicBrainz. (y/n): \") 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T15:52:13.149888",
+    "tw_uuid": "92858b25-a4da-4774-90ea-45b7c6137e31"
+  },
+  "af5845b21299686d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mb_sellos S los sellos con URLs de Wikipedia? Esto puede tardar y generar muchas solicitudes a Wikipedia. (y/n): \") 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T15:52:14.951756",
+    "tw_uuid": "d6125c98-9040-4d51-9cc5-7449698c9103"
+  },
+  "8b40cba73606dbf4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #rutracker S los artistas 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T15:52:16.823409",
+    "tw_uuid": "68f682a7-8f0d-43c8-bc43-cafa656a7a0d"
+  },
+  "b320cd7f7f5533a3": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #rutracker S los {total_artists} artistas (modo búsqueda completa)\") 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T15:52:18.618986",
+    "tw_uuid": "4134873e-5466-48b0-afd0-84090cc06392"
+  },
+  "b80231c65740a73e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #review_scrapper S los álbumes nuevamente\") 🛫 2026-08-12 📅 2026-11-10",
+    "status": "TODO",
+    "created": "2026-08-12T15:52:20.755118",
+    "tw_uuid": "514d168b-3fcf-4fef-aad0-54316f572de8"
+  },
+  "cc8d865e52aa4cd2": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-08-26 📅 2026-11-24",
+    "status": "TODO",
+    "created": "2026-08-26T01:57:34.984256",
+    "tw_uuid": "4307dffa-7b53-4e0f-b83f-0b67bb400888"
+  },
+  "dc22cf7d5515fd3f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-10-02 📅 2026-12-31",
+    "status": "TODO",
+    "created": "2026-10-02T18:40:20.699613",
+    "tw_uuid": "0f06eeb2-93ae-4b34-9127-ef0844e838b8"
+  },
+  "2122c66b4858c32f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-10-05 📅 2027-01-03",
+    "status": "TODO",
+    "created": "2026-10-05T20:39:08.431483",
+    "tw_uuid": "7ca41cc6-5a31-42ec-8c3f-70c84e46ddc2"
+  },
+  "b9b896915439c2e9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-10-07 📅 2027-01-05",
+    "status": "TODO",
+    "created": "2026-10-07T19:15:37.533791",
+    "tw_uuid": "39c7dfdc-23f5-4807-b652-cc2fec238436"
+  },
+  "fb61167bc50368c9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-10-09 📅 2027-01-07",
+    "status": "TODO",
+    "created": "2026-10-09T20:24:45.893189",
+    "tw_uuid": "fdf802b3-7fd4-4b1f-a67a-5ab9d51f4d70"
+  },
+  "db2552e9e9446678": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #music_fuzzy_module PRINCIPAL.\"\"\" 🛫 2026-10-16 📅 2027-01-14",
+    "status": "TODO",
+    "created": "2026-10-16T14:06:08.611753",
+    "tw_uuid": "3631e469-f8e1-480c-8045-d9f0a776dcad"
+  },
+  "3e6ecf9751dcfefd": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-10-16 📅 2027-01-14",
+    "status": "TODO",
+    "created": "2026-10-16T17:09:08.678534",
+    "tw_uuid": "c17a956b-25fe-482d-8abb-478aaa0fcbbc"
+  },
+  "35a6ce13b91090af": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #jaangle_module S los timers 🛫 2026-10-16 📅 2027-01-14",
+    "status": "TODO",
+    "created": "2026-10-16T22:16:19.140894",
+    "tw_uuid": "c1218585-7436-44d6-b4e6-378b4a40ed32"
+  },
+  "6b04f0e361e99ad1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-10-21 📅 2027-01-19",
+    "status": "TODO",
+    "created": "2026-10-21T23:00:01.636936",
+    "tw_uuid": "d84b31be-b47b-4891-903e-ef59ce350bc7"
+  },
+  "614a27017e2ffe4c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #discogs_vendedor All. WIP 🛫 2026-10-23 📅 2027-01-21",
+    "status": "TODO",
+    "created": "2026-10-23T01:20:34.659659",
+    "tw_uuid": "836b95a2-8830-4e35-b0cd-5fcd025a1ad2"
+  },
+  "ae1be01f1dad7e3f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #sops_env All. WIP 🛫 2026-10-23 📅 2027-01-21",
+    "status": "TODO",
+    "created": "2026-10-23T01:20:35.382344",
+    "tw_uuid": "ea537adc-1a9b-4c78-b9c2-00e3b3ab4fe7"
+  },
+  "4692dd51372dc0bb": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-10-25 📅 2027-01-23",
+    "status": "TODO",
+    "created": "2026-10-25T21:21:19.462771",
+    "tw_uuid": "beb116b2-a462-404b-a415-e62970f6339c"
+  },
+  "abd05782f9bd97b8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-10-27 📅 2027-01-25",
+    "status": "TODO",
+    "created": "2026-10-27T20:23:04.943955",
+    "tw_uuid": "646d3920-7d2e-40dc-8210-5b4bd7859cf9"
+  },
+  "b63677da6e515e5f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #redes_sociales MÁS ROBUSTO 🛫 2026-10-29 📅 2027-01-27",
+    "status": "TODO",
+    "created": "2026-10-29T23:00:01.876166",
+    "tw_uuid": "8ab6078a-73a0-4613-8912-669635e96e3b"
+  },
+  "4fdf97e9d5a62002": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #jaangle_module S los timers 🛫 2026-10-29 📅 2027-01-27",
+    "status": "TODO",
+    "created": "2026-10-29T23:00:02.492196",
+    "tw_uuid": "9a41f851-80ee-498b-9348-b6348b405c3b"
+  },
+  "0918c2454450bbdd": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #enlaces_artista_album - arreglar spotify url e id de album 🛫 2026-10-29 📅 2027-01-27",
+    "status": "TODO",
+    "created": "2026-10-29T23:00:03.097549",
+    "tw_uuid": "0d508046-9ec9-48c3-b3b8-79e127e075d5"
+  },
+  "e8ef35dd80d20601": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mb_sellos S los sellos? Esto puede tardar y generar muchas solicitudes a MusicBrainz. (y/n): \") 🛫 2026-10-29 📅 2027-01-27",
+    "status": "TODO",
+    "created": "2026-10-29T23:00:03.706689",
+    "tw_uuid": "11a13602-1aa0-4a1f-a74b-0eec7e12b85d"
+  },
+  "0a8b0db971466b17": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mb_sellos S los sellos con URLs de Wikipedia? Esto puede tardar y generar muchas solicitudes a Wikipedia. (y/n): \") 🛫 2026-10-29 📅 2027-01-27",
+    "status": "TODO",
+    "created": "2026-10-29T23:00:04.343117",
+    "tw_uuid": "0dc19424-87eb-4f24-9dd9-cf3ffb447d1f"
+  },
+  "927a8d3106d7d030": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #rutracker S los artistas 🛫 2026-10-29 📅 2027-01-27",
+    "status": "TODO",
+    "created": "2026-10-29T23:00:05.006226",
+    "tw_uuid": "37825240-fb03-4743-b16b-e7636358b3d3"
+  },
+  "37e3021b05be6c66": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #rutracker S los {total_artists} artistas (modo búsqueda completa)\") 🛫 2026-10-29 📅 2027-01-27",
+    "status": "TODO",
+    "created": "2026-10-29T23:00:05.634178",
+    "tw_uuid": "b5aae305-08c9-4cc2-b30a-6c18e3c4ebf7"
+  },
+  "da060c5b0517ccd5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #review_scrapper S los álbumes nuevamente\") 🛫 2026-10-29 📅 2027-01-27",
+    "status": "TODO",
+    "created": "2026-10-29T23:00:06.353788",
+    "tw_uuid": "b6b5f7d3-121a-4b6e-9be5-6548e885d05f"
+  },
+  "f35c9f9f5e9e5042": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #music_fuzzy_module PRINCIPAL.\"\"\" 🛫 2026-10-29 📅 2027-01-27",
+    "status": "TODO",
+    "created": "2026-10-29T23:00:07.010073",
+    "tw_uuid": "3a39123c-5a4f-43fc-be8a-e3c5ff7c5490"
+  },
+  "d8cc325113613a76": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-10-31 📅 2027-01-29",
+    "status": "TODO",
+    "created": "2026-10-31T01:18:17.839007",
+    "tw_uuid": "25c39061-fc8b-46ab-b2ae-f5e50a49e2af"
+  },
+  "5e7bc3fa53246ae9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #creating-a-new-theme defined search path. This makes it easier for end-users to override the theme's presentation. 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T02:27:36.421140",
+    "tw_uuid": "bd3cadd4-ef9c-481e-9e9c-1467416b30c6"
+  },
+  "3f0ae0a37deb0bdf": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T18:10:32.382018",
+    "tw_uuid": "431aa57a-fee6-42b3-979a-50aa8df87460"
+  },
+  "5c8cc1218c0a0afa": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #renombrar_mix Notes: 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T22:02:16.790213",
+    "tw_uuid": "a74d9ab1-5ded-49e1-ba95-816c5e7c66cc"
+  },
+  "26108264535675af": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #etiquetar_mix Notes: 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T22:02:17.358098",
+    "tw_uuid": "f073c587-6576-4366-8a15-45a2ba2a5070"
+  },
+  "fefcdfe4ea12db56": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav en Obsidian @Scripts @tareas due:2025-02-11 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:36.661572",
+    "tw_uuid": "606f3a3f-2202-43a7-8278-41491c976882"
+  },
+  "22c1ea533c75bbda": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR = Path(\"/mnt/windows/FTP/wiki/Obsidian/Important/todotxt/todo\")  # CHANGE!!! 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:37.231187",
+    "tw_uuid": "77185f3f-7b56-487c-ba54-b88c2a8433f3"
+  },
+  "121baf6c9e89e361": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR_ROOT = Path(\"/mnt/windows/FTP/wiki/Obsidian/Important/todotxt/\") 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:37.799860",
+    "tw_uuid": "b5d38c58-294b-48ba-829d-9bfa43f48f78"
+  },
+  "4aaf835412f79b8c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR_ROOT / \"todo\" / \"t_todo.todotxt\" 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:38.373282",
+    "tw_uuid": "fb1c391a-1cb1-4c37-b159-3c8bfc9a9f29"
+  },
+  "a38ff13d90758709": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR_ROOT / \"albums\" / \"a_todo.txt\" 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:38.944170",
+    "tw_uuid": "759a1094-13c0-4bdd-a9b1-c61da455e8c4"
+  },
+  "ba23ebd9c1f19734": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav {titulo_obsidian} 📅 {fecha_fin} ⏳ {fecha_inicio}\") 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:39.518992",
+    "tw_uuid": "e191e88d-bed9-4989-b656-c0e050249f82"
+  },
+  "0d1a788e19db4f4a": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR}/t_todo.todotxt\" > \"{TODO_DIR_ROOT}/tw_from_t_todo.json\"' 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:40.094345",
+    "tw_uuid": "528cdf4c-0af6-4700-bf69-2fe5e52026c0"
+  },
+  "73ddc79ff7aac129": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR}/tw_from_t_todo.json\" | task import' 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:40.667449",
+    "tw_uuid": "d0dc2063-5d6b-49cf-9c44-b47250642095"
+  },
+  "d7f1cbf777b5f226": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav corregir importacion para no duplicar 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:41.245830",
+    "tw_uuid": "58aa3f78-f3bd-4159-a28d-5aea5e639308"
+  },
+  "99553a7dfb1fa094": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd _DIR = Path(\"/mnt/windows/FTP/wiki/Obsidian/Important/todotxt/todo\")  # CHANGE if needed 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:41.816327",
+    "tw_uuid": "58e2f140-5c56-4559-b1b7-1d5ff06fe74a"
+  },
+  "01a349add0e85332": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd _DIR_ROOT = Path(\"/mnt/windows/FTP/wiki/Obsidian/Important/todotxt/\") 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:42.398339",
+    "tw_uuid": "474c5ed5-4842-4d31-9363-a93ccd034c4a"
+  },
+  "bae6047c05b5e681": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd MAN_FILE = Path(f\"{HOME}/Scripts/.content/logs/todoman_tasks_temp.txt\") 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:42.976112",
+    "tw_uuid": "dbbd68b3-2fdf-444a-84b6-7ad07170f837"
+  },
+  "b6c2e8e5936db542": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd S de scripts y los añada a todotxt 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:43.552453",
+    "tw_uuid": "2597fe34-7109-4e0b-98a3-8f516b37f265"
+  },
+  "0ea1050b2f2a6795": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd _DIR_ROOT / \"albums\" / \"a_todo.txt\" 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:44.134773",
+    "tw_uuid": "8750c78b-f2de-415e-99ed-f7e73d6e3d7f"
+  },
+  "953df39bc586caf6": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd _DIR_ROOT / \"todo\" / \"t_todo.todotxt\" 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:44.708749",
+    "tw_uuid": "a30f80bf-2d1c-4bbf-8027-7e8695f47649"
+  },
+  "4324b94cf46b665e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #vdirsyncer_to_the_workd _DIR_ROOT}/tw_from_{'a' if is_music else 't'}_todo.json\" 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:45.285558",
+    "tw_uuid": "7d42b25d-035d-4dcc-b27e-9eabb9541f16"
+  },
+  "0aa02b78b145c712": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR = Path(\"/mnt/windows/FTP/wiki/Obsidian/Important/todotxt/todo\")  # CHANGE!!! 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:45.858785",
+    "tw_uuid": "2dce45d2-9cc9-4660-95b0-df026cbbdce8"
+  },
+  "b35335d7d521163f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR_ROOT = Path(\"/mnt/windows/FTP/wiki/Obsidian/Important/todotxt/\") 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:46.435612",
+    "tw_uuid": "ddd7ee1c-3bdd-40c7-a285-9f88aada9da0"
+  },
+  "e9b6361ec2d8b385": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR_ROOT / \"temp_export.todotxt\" 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:47.013461",
+    "tw_uuid": "b70e3f14-158d-4379-b7af-f0785b95f53b"
+  },
+  "ab62deaa15d5234b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR_ROOT / \"albums\" / \"a_todo.txt\" 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:47.706351",
+    "tw_uuid": "175a00c2-faea-4d11-b8c7-5aa491c2231e"
+  },
+  "e385177fc802311f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR_ROOT / \"todo\" / \"t_todo.todotxt\" 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:48.271896",
+    "tw_uuid": "5960f053-73b4-4700-bbee-ee6e0abc6acf"
+  },
+  "c3833281710a3c7c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world \\b|[#@]\\S+', '', titulo_ascii).strip() 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:48.849690",
+    "tw_uuid": "700c3a6e-c341-4e98-8b48-7c20c485e992"
+  },
+  "2de7d742335d88fc": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian_tasks_to_the_world _DIR_ROOT}/tw_from_t_todo.json\" 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:49.423057",
+    "tw_uuid": "62c75b8b-7109-4c7b-b2ff-37e22e406d29"
+  },
+  "9bea7b65a6fb537e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #migrar_sda_ext4 $disco (los ${TAMANO_EXTERNO} bytes del modelo $MODELO_EXTERNO) y se crea una ext4.\" \"BORRAR externo\" 🛫 2026-11-06 📅 2027-02-04",
+    "status": "TODO",
+    "created": "2026-11-06T23:09:49.994392",
+    "tw_uuid": "3572cb7a-267e-4ebd-93c1-46bffded8a72"
+  },
+  "d2fc1ba7fb8836c4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #dotfiles_quick_editor _albums/todo.txt\u0000E\u0004",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:13.651057",
+    "tw_uuid": null
+  },
+  "ac288848beff854e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #dotfiles_quick_editor _albums\u0000;\u0003y\u0002/home/huan/.local/share/chezmoi/dot_config/TODO_albums\u00004\u0003k\u0002/home/huan/.local/share/chezmoi/dot_config/TODO\u0000;\u0003y\u0002/home/huan/.local/share/chezmoi/dot_config/MusicBrainz\u0001/\u0003a\u0002/home/huan/.local/share/chezmoi/dot_config\u0001_/\u0003a\u0002/home/huan/.local/share/chezmoi/dot_config\u0001^\u0000\u0000\u0000/\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000$\u0003K\u0002/home/huan/.local/share/chezmoi\u0001]$\u0003K\u0002/home/huan/.local/share/chezmoi\u0001\\$\u0003K\u0002/home/huan/.local/share/chezmoi\u0001[$\u0003K\u0002/home/huan/.local/share/chezmoi\u0001Z$\u0003K\u0002/home/huan/.local/share/chezmoi\u0001Y$\u0003K\u0002/home/huan/.local/share/chezmoi\u0000$\u0003K\u0002/home/huan/.local/share/chezmoi\u0000$\u0003K\u0002/home/huan/.local/share/chezmoi\u0000$\u0003K\u0002/home/huan/.local/share/chezmoi\u0000$\u0003K\u0002/home/huan/.local/share/chezmoi\u0000$\u0003K\u0002/home/huan/.local/share/chezmoi\u0000$\u0003K\u0002/home/huan/.local/share/chezmoi\u0000$\u0003K\u0002/home/huan/.local/share/chezmoi\u0000$\u0003K\u0002/home/huan/.local/share/chezmoi\u0000$\u0003K\u0002/home/huan/.local/share/chezmoi\u0000$\u0003K\u0002/home/huan/.local/share/chezmoi\u0000#\u0003K\u0001/home/huan/.local/share/chezmoi\u0018#\u0003K\u0001/home/huan/.local/share/chezmoi\u0017#\u0003K\u0001/home/huan/.local/share/chezmoi\u0014#\u0003K\u0001/home/huan/.local/share/chezmoi",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:13.653529",
+    "tw_uuid": null
+  },
+  "5dfa0da2156371fa": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #dotfiles_quick_editor _albums/todo.txt\u0000$\u0003K\u0002dot_config/TODO_albums/todo.cfg\u0000",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:13.655892",
+    "tw_uuid": null
+  },
+  "db69e70df9031a30": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #obsidian-fuzzy - No muestra coincidencias por contenido 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:14.672184",
+    "tw_uuid": "88e3ce13-f091-404d-8be1-15e871583470"
+  },
+  "fb90b7582d9e74c4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #concert_search S los conciertos (sin lÃ­mite de 5) 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:15.431984",
+    "tw_uuid": "95cec2a5-8dba-4e96-a93a-bc8f65c2c90b"
+  },
+  "0452363aa9d64951": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #concert_search S los conciertos 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:16.204058",
+    "tw_uuid": "39fd73b9-07cf-4771-bd12-cbf2608c10c5"
+  },
+  "344b46b3c4355bf0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:17.126012",
+    "tw_uuid": "f8ad2d55-d1d9-4ef3-b88a-2310b73290bd"
+  },
+  "7300d92bc0752559": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #sp_sync_mixxx 1: Intentar leer tags de metadatos (PREFERIDO) 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:17.836038",
+    "tw_uuid": "d69a5d2e-3a4a-46de-8b0c-7604c4231e83"
+  },
+  "fdb2e7a0347157fa": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #sp_sync_mixxx 2: Fallback - parsear nombre de archivo 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:18.498777",
+    "tw_uuid": "3c063e68-20db-4d4a-828b-40e0deff98ee"
+  },
+  "dca663af294fc79b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s del calendario de tareas (CALENDAR_TASKS). 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:19.197087",
+    "tw_uuid": "e6829ab6-4512-4a76-b4d5-dfad9be1d011"
+  },
+  "672c75c5b1686b00": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas , no se consulta Last.fm) 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:19.895451",
+    "tw_uuid": "27c545bc-148c-4f69-baa3-9d18233026a0"
+  },
+  "8637fbc8b6a0e6f4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas S los VTODOs del calendario de tareas (CALENDAR_TASKS). 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:20.574520",
+    "tw_uuid": "482053aa-eff2-40ae-a772-e3252983349b"
+  },
+  "f6e53bdc7f685fb8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas . 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:21.263086",
+    "tw_uuid": "f1969486-9c08-4246-9555-49561aa31fe0"
+  },
+  "b4338eab88ef886c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s sin DUE → asigna DUE = DTSTART + 3 meses. 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:21.969819",
+    "tw_uuid": "c82a315a-e004-4bb9-a5ac-83fd9fd45780"
+  },
+  "89e65591c679deb9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas correspondiente → crea VTODO en CALENDAR_TASKS. 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:22.649907",
+    "tw_uuid": "d72448ed-2002-46da-b1a2-be03c451ecb9"
+  },
+  "75618183d3c65975": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas (loop principal): 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:23.322083",
+    "tw_uuid": "4e2b238f-e08e-4d25-85c9-94f3f7bd876a"
+  },
+  "e2309a24b51f3088": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas ya tiene COMPLETED → saltar paso Last.fm. 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:24.031034",
+    "tw_uuid": "b9561a55-ea92-4169-aeeb-841489b0ca42"
+  },
+  "7a55d32af8cc0b7e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas COMPLETED + actualiza DB. 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:24.711759",
+    "tw_uuid": "bebf78a3-4c3f-41c4-bcf9-e8e25fc9d8a4"
+  },
+  "eca9b147b3ac00f0": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s. 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:25.416213",
+    "tw_uuid": "7083c030-b6da-4e47-855e-5983bff1569a"
+  },
+  "ebc2b501f5b09a2d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas \": 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:26.119193",
+    "tw_uuid": "9006e01e-b5a3-4509-b991-9c8de4788f67"
+  },
+  "a52b3a6541879020": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas S 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:26.809042",
+    "tw_uuid": "ff3ec449-4245-4d2e-b6b3-d3de8e052e8f"
+  },
+  "b4dfa5c05fe85555": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas sin DTSTART pero con DUE, asigna DTSTART = DUE − 3 meses 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:27.532777",
+    "tw_uuid": "caf506d7-9ee0-45b5-91bc-8a1770027fe4"
+  },
+  "e386f950a47ee0aa": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas que tiene DTSTART pero carece de DUE, asigna 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:28.208343",
+    "tw_uuid": "57aa8c83-c26a-4aeb-bd16-acfc4e751775"
+  },
+  "cb009b6ad7ef23ae": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas en el calendario de tareas. Retorna href o None.\"\"\" 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:28.904638",
+    "tw_uuid": "a2da7053-a6cc-4c3d-8cf2-c2b977b7c7c2"
+  },
+  "152f0607a2640a17": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas {e}\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:29.629455",
+    "tw_uuid": "44234323-eeb0-4526-87c9-ea6f285e6dfa"
+  },
+  "61549b62864e1084": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s del calendario de tareas.\" 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:30.394494",
+    "tw_uuid": "3b8d3bc7-5c22-445a-b7ae-d3f90cc894f3"
+  },
+  "04f4c37a2849373d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s...\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:31.111367",
+    "tw_uuid": "d375cfb1-3030-4e87-8791-37b9abb87901"
+  },
+  "592ff09647f43479": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas , no solo los del rango --since. 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:31.868672",
+    "tw_uuid": "780170f8-0761-49f7-8951-59472463c8aa"
+  },
+  "7d9ebbc3f33380fa": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s total:       {len(tasks)}\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:32.624932",
+    "tw_uuid": "0036d60a-fd51-42e8-b0bf-26109905bdc5"
+  },
+  "947adf5022660178": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s sin DUE ──────────────────────────────────────────── 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:33.323654",
+    "tw_uuid": "5a847638-7f13-4a82-a4d2-08864c1d7781"
+  },
+  "6875bda6e5a6a650": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s sin DUE...\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:34.036876",
+    "tw_uuid": "13a505c3-70f5-4623-ab38-b91e4e905d65"
+  },
+  "4efd73c452bbc869": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas (s) corregidos (DUE = DTSTART + 3 meses)\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:34.748836",
+    "tw_uuid": "546037e6-5403-47f9-9bfa-56562992371f"
+  },
+  "5aeeb48e2bb82ef1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s que reparar\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:35.460180",
+    "tw_uuid": "355927cb-44a5-4001-bb26-d313189a713c"
+  },
+  "ebb613809a1945db": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s para VEVENTs en rango sin tarea ────────────────────── 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:36.144340",
+    "tw_uuid": "f54bbebb-661f-4751-a2db-c6ec13570c84"
+  },
+  "c29df9c8fb62fd00": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas ...\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:36.834465",
+    "tw_uuid": "7055b7d8-4dd9-4fd7-9f01-c7ea86188313"
+  },
+  "eed08168559bd3fb": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas , nada que crear 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:37.552225",
+    "tw_uuid": "c6f1e95d-d354-4dd0-a5e7-0c4f4f0b8c3a"
+  },
+  "5a8a5be4d53b80b9": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas → {artist} — {album} ({release_date})\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:38.252944",
+    "tw_uuid": "790d17e5-8d25-4645-9d0b-d08ffb9149a5"
+  },
+  "946f7ef8fd17c656": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas creado: {href}\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:38.943113",
+    "tw_uuid": "b7b0c782-112e-4343-b481-50e6b3cbbb4c"
+  },
+  "570b968ed02d9c75": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas , se salta\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:39.674844",
+    "tw_uuid": "7e0e0b8e-224e-4830-97f7-ad3393361f3d"
+  },
+  "bdb39ab74d48d392": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas \") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:40.419183",
+    "tw_uuid": "a4eb9c0b-9ced-430e-818d-91eb17cd0eed"
+  },
+  "73505be5969aed6f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas a la vez ───────────────────────────────── 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:41.115931",
+    "tw_uuid": "c13f3ebf-f9c4-4bd5-a0fb-12298c783e99"
+  },
+  "a0c7c12c608c0ff6": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas (s) como fuente de verdad...\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:41.828501",
+    "tw_uuid": "73dbe0f8-fbd2-4e39-abca-0041a8df3ca3"
+  },
+  "4f96e2f98f74e7db": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas (fuente de verdad) 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:42.514265",
+    "tw_uuid": "56383b98-54b5-4405-a7ce-dca4ac7ec0da"
+  },
+  "65f84cdd44ddf1a4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas listened_date = task.get(\"listened_date\")   # COMPLETED del VTODO 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:43.230246",
+    "tw_uuid": "7b48b353-4310-4fc2-813e-7be042290f38"
+  },
+  "751a9de14c4520e8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas DTSTART actualizado con fecha Airsonic\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:43.948067",
+    "tw_uuid": "ad3d01a7-5450-4336-8f6a-94b19fa0f1a1"
+  },
+  "0c15447022ddd22a": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas con fecha Airsonic: {e}\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:44.635982",
+    "tw_uuid": "5adc795e-95cd-441e-ac25-9e9627a718d6"
+  },
+  "7c7ad84a694fd711": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas ─────────────────── 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:45.386248",
+    "tw_uuid": "ec912d3b-d24a-4c93-8ec8-bd5a5b4683a2"
+  },
+  "f599c5412ee038ce": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas ya está completado → no consultar Last.fm ──────── 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:46.081520",
+    "tw_uuid": "1a84a100-b6fe-43be-b353-05b5ca6d2cb9"
+  },
+  "87f57f54c71ed518": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas marcado COMPLETED\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:46.786366",
+    "tw_uuid": "f913e357-5aff-47fa-85ea-c8b552c432bf"
+  },
+  "c6ffc0044f44535d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s procesados:         {stats['db_updated']}\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:47.524485",
+    "tw_uuid": "fa9b42bd-4bf6-4097-a756-1eaa6bdc4c3e"
+  },
+  "373d2eba1cd09f1a": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #cal_to_estadisticas s creados:            {stats['vtodo_created']}\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:48.479453",
+    "tw_uuid": "1187dcea-3650-4902-9b9c-f59eb9b0b3cf"
+  },
+  "6ee7f6383ad6e79e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_obs_md Manejo de errores 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:49.158523",
+    "tw_uuid": "c2b47833-8208-4abf-8e8a-559a4644d3fa"
+  },
+  "a45a1af17d7a0dd4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md or # TODO 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:49.903610",
+    "tw_uuid": "d37c3487-4df5-47dd-8673-c9eef1a91ac7"
+  },
+  "2dd45d39aff50a4b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md comments from file content. 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:50.604708",
+    "tw_uuid": "f8272b0b-001d-4def-997d-9f744cc26e7d"
+  },
+  "59a957c37c0a8d30": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md lines 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:51.310125",
+    "tw_uuid": "8dd24312-9f6d-4a79-98c2-53648b0b418e"
+  },
+  "21152d77766cd9e6": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md comments with or without # 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:52.062942",
+    "tw_uuid": "3ce4724d-6c5c-4f04-b79b-5738727d410f"
+  },
+  "336c2efc469dc071": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md ?\\s*(.+)',  # Matches #TODO: or # TODO 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:52.779943",
+    "tw_uuid": "5edd430f-94f9-4795-8a7d-388837f0f824"
+  },
+  "522a56d004d6e0e4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md ?\\s*(.+)'    # Matches TODO: without # 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:53.466543",
+    "tw_uuid": "f6931987-5026-4cb3-97cc-3e6f393c48e3"
+  },
+  "ce0310fa79f23d9d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s to the task file. 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:54.184848",
+    "tw_uuid": "8bb062e0-d9a6-40c2-b686-d6f81493208b"
+  },
+  "9505b717517c02bf": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md entries 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:54.892283",
+    "tw_uuid": "f69a8565-fa63-47d1-bc28-d96ac456d7da"
+  },
+  "4a5718a384860778": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md #{filename_tag} {todo} 🛫 {today} 📅 {three_months_later}\" 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:55.618801",
+    "tw_uuid": "ab50c110-97b6-491f-8556-8415e8c83c8c"
+  },
+  "5ae6e0b6ea504842": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s if they don't already exist 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:56.522470",
+    "tw_uuid": "04b8744a-e8d8-4d5e-84af-07c71c9a38ac"
+  },
+  "f2b9e44974810d8e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:57.280530",
+    "tw_uuid": "5f63d060-b05c-4096-a119-b63e3e433e56"
+  },
+  "c97cdf8c3763b55e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s to task file if any exist 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:57.991438",
+    "tw_uuid": "c8d9b0f3-e9d1-4bac-ad7f-6353149d2e9c"
+  },
+  "07ebb96167375ffe": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s from {rel_path}\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:58.705061",
+    "tw_uuid": "77ac1ed9-f6af-47d0-b584-86c89ce6330f"
+  },
+  "3d2447176708d50b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #scripts_to_md s from {rel_path}: {e}\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:57:59.440561",
+    "tw_uuid": "aecbeebe-d233-430c-aec1-9b2b6384f27c"
+  },
+  "0521ee33f3de4dcb": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md or # TODO 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:00.211691",
+    "tw_uuid": "29b369cf-d80a-4d0f-963b-40ef8fc66a4a"
+  },
+  "fd85e2f1e5a86992": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md comments from file content. 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:01.077328",
+    "tw_uuid": "5371c64a-bc94-4379-b0a3-161b2bcdd033"
+  },
+  "a1cf86794978f89e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md lines 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:01.778914",
+    "tw_uuid": "28171a80-2ad5-41d4-9de1-8104833901e7"
+  },
+  "de295482af7c10f4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md comments with or without # 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:02.548510",
+    "tw_uuid": "37e7cb15-0ba2-4d94-a3b5-5a58f0191964"
+  },
+  "d139cfc7cf575843": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md ?\\s*(.+)',  # Matches #TODO: or # TODO 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:03.317307",
+    "tw_uuid": "76140e17-e0fd-4afc-a386-ba902e1fdc5a"
+  },
+  "00f12ddac249fbf3": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md ?\\s*(.+)'    # Matches TODO: without # 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:04.021553",
+    "tw_uuid": "7ad60a65-8f8c-4653-acd8-094737e59182"
+  },
+  "da2653ce1cc84ead": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md s to the task file. 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:04.736217",
+    "tw_uuid": "7a0b1907-5bec-449b-a47c-091ac2ce4ca9"
+  },
+  "d67e3e172757b39d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md entries 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:05.452624",
+    "tw_uuid": "accaeea1-c2a5-4916-a9c3-01c9953285da"
+  },
+  "b6a0581fe7a3efc6": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md #{filename_tag} {todo} 🛫 {today} 📅 {three_months_later}\" 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:06.132205",
+    "tw_uuid": "5f24c936-d9e2-4640-b640-638a95633371"
+  },
+  "59311924d05b7b32": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md s if they don't already exist 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:06.872086",
+    "tw_uuid": "92d24469-1f39-49df-b433-0a7658425268"
+  },
+  "ab72abd15a4c6eac": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md s después de actualizar 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:07.602612",
+    "tw_uuid": "0a552bdf-3102-4120-8bc0-e3fec5ba507f"
+  },
+  "ee68670be4d1a8ac": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mfuz_to_md s extraídos de {rel_path}\") 🛫 2026-11-10 📅 2027-02-08",
+    "status": "TODO",
+    "created": "2026-11-10T21:58:08.295438",
+    "tw_uuid": "10e03a2c-a4c4-46cd-aaec-c6d356e497a4"
+  },
+  "196c12aac3d61577": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-11T05:00:08.470809",
+    "tw_uuid": "da3986e1-28c6-427d-bb66-9fc83bf832fc"
+  },
+  "e6e0e26067e705cf": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main S los enlaces disponibles 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-11T14:34:36.659028",
+    "tw_uuid": "f8020828-c595-44b9-9826-616746e900ca"
+  },
+  "96e4caa29c9621a7": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N \\ 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-11T14:34:37.296574",
+    "tw_uuid": "2c5f07df-2d32-43c8-b8f3-2e02132fcb4c"
+  },
+  "4b693825f7920626": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N\" && \"$DB_MASTODON\" != \"NULL\" && \"$DB_MASTODON\" != \"\" ]]; then 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-11T14:34:37.955853",
+    "tw_uuid": "87ed1080-57ed-4f3a-81e6-d8b608c9b350"
+  },
+  "3cb220628a3a986c": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N=\"[![mastodon](../links/svg/mastodon.png (mastodon))]($DB_MASTODON)\" 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-11T14:34:38.586505",
+    "tw_uuid": "c4b0f060-5c6b-4e0a-97e7-27f9d835bd23"
+  },
+  "c4d08a6e54f0d214": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N=\"<!-- [![mastodon](../links/svg/mastodon.png (mastodon))](not_in_db) -->\" 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-11T14:34:39.221532",
+    "tw_uuid": "cef46c3f-f22f-4791-a185-ea08d4168eb6"
+  },
+  "e97ff958b587d71f": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main S los enlaces desde base de datos...\" 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-11T14:34:39.871550",
+    "tw_uuid": "b645b8d9-04eb-4c83-ba7a-3ed8be8b0d57"
+  },
+  "8a43e3eacd7dc66d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N\" 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-11T14:34:40.524302",
+    "tw_uuid": "d9260809-3b06-431b-81f2-4fe4792ad923"
+  },
+  "79439492d26244fc": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #main N\" \"$LINK_BLUESKY\" \"$LINK_TUMBLR\" \"$LINK_MYSPACE\") 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-11T14:34:41.161939",
+    "tw_uuid": "fc3c0a68-babc-4882-8f0a-75d0bbc005db"
+  },
+  "7650c2b42b12a58e": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #enlaces_artista_album - arreglar spotify url e id de album 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-11T19:39:33.740866",
+    "tw_uuid": "53a9572e-494f-4da6-90df-9318f3bfb13b"
+  },
+  "75b5ce92fe042d36": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #enlaces_artista_album #       - copiar artist 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-11T19:39:34.393201",
+    "tw_uuid": "aada8f36-4968-41d4-bedd-3f4fa4e303db"
+  },
+  "2ff71b5926111ce1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav en Obsidian @Scripts @tareas due:2025-02-11 🛫 2026-11-11 📅 2027-02-09",
+    "status": "TODO",
+    "created": "2026-11-12T00:42:36.678159",
+    "tw_uuid": "0b701bf6-48e7-44b9-8d55-d5b9a87b31eb"
+  },
+  "00e15f44133a6db4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR = Path(\"/mnt/windows/FTP/wiki/Obsidian/Important/todotxt/todo\")  # CHANGE!!! 🛫 2026-11-12 📅 2027-02-10",
+    "status": "TODO",
+    "created": "2026-11-12T00:42:37.291530",
+    "tw_uuid": "74e269d3-b638-4dac-aaa8-bd2ce47d912d"
+  },
+  "b0f4e5ac737f1cb4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR_ROOT = Path(\"/mnt/windows/FTP/wiki/Obsidian/Important/todotxt/\") 🛫 2026-11-12 📅 2027-02-10",
+    "status": "TODO",
+    "created": "2026-11-12T00:42:37.900823",
+    "tw_uuid": "5081c0d0-d1bd-40c3-91ab-0b64ecc9e5b8"
+  },
+  "ae789a100de2b0a1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR_ROOT / \"todo\" / \"t_todo.todotxt\" 🛫 2026-11-12 📅 2027-02-10",
+    "status": "TODO",
+    "created": "2026-11-12T00:42:38.501756",
+    "tw_uuid": "b7c61063-62fd-455c-ac0d-2b9a0a7820ba"
+  },
+  "97257f247f6a13ba": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR_ROOT / \"albums\" / \"a_todo.txt\" 🛫 2026-11-12 📅 2027-02-10",
+    "status": "TODO",
+    "created": "2026-11-12T00:42:39.100961",
+    "tw_uuid": "87a2a5c3-1491-4155-8940-b966ed90193c"
+  },
+  "1aa4f827890e40a5": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav {titulo_obsidian} 📅 {fecha_fin} ⏳ {fecha_inicio}\") 🛫 2026-11-12 📅 2027-02-10",
+    "status": "TODO",
+    "created": "2026-11-12T00:42:39.753100",
+    "tw_uuid": "1adbf688-b714-4f93-8ba1-ee314765aca9"
+  },
+  "6aee0fb24a129be8": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR}/t_todo.todotxt\" > \"{TODO_DIR_ROOT}/tw_from_t_todo.json\"' 🛫 2026-11-12 📅 2027-02-10",
+    "status": "TODO",
+    "created": "2026-11-12T00:42:40.419690",
+    "tw_uuid": "8cf7b04d-5291-4333-93d1-bd0104cdb09c"
+  },
+  "0ddd67f4f6159023": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav _DIR_ROOT}/tw_from_t_todo.json\"' 🛫 2026-11-12 📅 2027-02-10",
+    "status": "TODO",
+    "created": "2026-11-12T00:42:41.106459",
+    "tw_uuid": "b7afb9c1-d5fd-486a-8c37-f98c9bfd7523"
+  },
+  "6abe8b7936b3c1f1": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #crear_tarea_caldav corregir importacion para no duplicar 🛫 2026-11-12 📅 2027-02-10",
+    "status": "TODO",
+    "created": "2026-11-12T00:42:41.776315",
+    "tw_uuid": "9d323d86-b5ed-43ce-a5ba-3631a92ee183"
+  },
+  "f2df849b0c64e7d4": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #enlaces_artista_album #       - copiar artist 🛫 2026-11-12 📅 2027-02-10",
+    "status": "TODO",
+    "created": "2026-11-12T18:31:02.237442",
+    "tw_uuid": "1f3cb8ee-3844-4427-9cb8-d2e0e11b207e"
+  },
+  "650fc6b6003d705b": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-11-13 📅 2027-02-11",
+    "status": "TODO",
+    "created": "2026-11-13T23:00:34.416776",
+    "tw_uuid": "6844045a-67db-45c1-89fb-e34016930925"
+  },
+  "10bc2a6d3f23df80": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #bandcamp_carpetas_disroot .sh2025-01-259\u0004\u0003e!Spaces/Scripts/tareas/crear_evento_caldav.sh2025-01-25,\u0003\u0003K!Spaces/Scripts/tareas/README.md2025-01-25\"\u0002\u0003K 🛫 2026-11-17 📅 2027-02-15",
+    "status": "TODO",
+    "created": "2026-11-17T00:23:27.106837",
+    "tw_uuid": null
+  },
+  "a0272a24840487a2": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-11-25 📅 2027-02-23",
+    "status": "TODO",
+    "created": "2026-11-25T17:39:17.026477",
+    "tw_uuid": "5ae4eb0c-82ae-4a6d-9d7e-1baee6ab8008"
+  },
+  "2d8257c6f94fd17d": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #mover_mix_playerctl Notes: 🛫 2026-12-04 📅 2027-03-04",
+    "status": "TODO",
+    "created": "2026-12-04T17:12:30.150302",
+    "tw_uuid": "88c6bb83-ade9-4eab-bb07-aff75e0b8fc5"
+  },
+  "40964bd811f45797": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #calidad_audio Notes: 🛫 2026-12-04 📅 2027-03-04",
+    "status": "TODO",
+    "created": "2026-12-04T20:15:30.227152",
+    "tw_uuid": "c963e4a6-5edc-447b-a272-726950d6d075"
+  },
+  "5f2f55e2702627cc": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #panel_calidad Notes: 🛫 2026-12-04 📅 2027-03-04",
+    "status": "TODO",
+    "created": "2026-12-04T20:15:30.899752",
+    "tw_uuid": "4bcba5a8-622a-4022-a8df-41e98b965dff"
+  },
+  "84500c1d9092ab9a": {
+    "md_file": "/home/huan/notes/Important/Tareas.md",
+    "text": "TODO: #revisar_calidad_mix Notes: 🛫 2026-12-04 📅 2027-03-04",
+    "status": "TODO",
+    "created": "2026-12-04T20:15:31.523302",
+    "tw_uuid": "3a49506a-f115-4972-a6a8-31a2b80a9ffa"
   }
 }
