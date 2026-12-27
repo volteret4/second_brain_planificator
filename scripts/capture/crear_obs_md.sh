@@ -65,7 +65,7 @@ for subcarpeta in "${subcarpetas[@]}"; do
 done
 echo "primera letra__$primera_letra"
 echo "botones_$botones"
-tag="$(python3 $HOME/Scripts/utilities/menu_pollo2.py ${botones} | awk 'NR==1 {print $1}')"
+tag="$(python3 "$(dirname "$(realpath "$0")")/../utils/menu_pollo2.py" ${botones} | awk 'NR==1 {print $1}')"
 
 if [[ -z $tag ]]; then
     exit 0

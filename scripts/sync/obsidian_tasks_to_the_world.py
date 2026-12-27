@@ -555,7 +555,8 @@ def main():
             
             # Exportar a JSON para taskwarrior
             json_path = f"{TODO_DIR_ROOT}/tw_from_t_todo.json"
-            export_cmd = f'python "{HOME}/Scripts/tareas/json_todotxt.py" "{todo_file}" > "{json_path}"'
+            conversor = Path(__file__).resolve().parents[1] / "utils/json_todotxt.py"
+            export_cmd = f'python "{conversor}" "{todo_file}" > "{json_path}"'
             run_command(export_cmd, shell=True)
             logger.info(f"Exportado JSON para taskwarrior: {json_path}")
             
